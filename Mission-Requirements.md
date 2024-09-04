@@ -7,3 +7,16 @@
 5. The spacecraft shall detumble to a residual angular velocity less than 3 deg/sec.
 6. The spacecraft shall demonstrate orbit determination with absolute position errors less than 50 km.
 7. The spacecraft shall downlink at least 10 images of the Earth in at least VGA (640x480) resolution.
+
+
+# Level 2
+
+## Mechanical
+
+## Embedded
+
+## Comms/Ops
+
+## GNC
+
+## Vision
