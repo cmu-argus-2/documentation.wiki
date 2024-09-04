@@ -1,1 +1,0 @@
-[<iframe src="https://docs.google.com/spreadsheets/d/1wcYUgKcsbuGamVGXIRxTmKtg75OwHR4DsGFdZZPg9So/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>](https://docs.google.com/spreadsheets/d/1wcYUgKcsbuGamVGXIRxTmKtg75OwHR4DsGFdZZPg9So/pubhtml?gid=0&single=true)
