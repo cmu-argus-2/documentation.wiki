@@ -13,6 +13,18 @@
 
 ## Mechanical
 
+### Structure
+
+1. Requirement
+
+> Test/Verification
+
+2. Requirement
+
+> Test/Verification
+
+### Thermal
+
 ## Embedded
 
 ## Comms/Ops
