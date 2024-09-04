@@ -1,0 +1,1 @@
+Interfaces between subsystem teams are [tracked in this spreadsheet](https://docs.google.com/spreadsheets/d/1wcYUgKcsbuGamVGXIRxTmKtg75OwHR4DsGFdZZPg9So/edit?usp=sharing)
