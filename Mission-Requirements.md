@@ -126,6 +126,12 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 8. The communications subsystem shall achieve a minimum link margin of 3 dB between the cubesat and the ground station, accounting for free-space path loss, atmospheric losses, antenna gain, and power availability.
 > Test/verification: Confirm with calculated link budget
 
+### Operations
+1. Designing and creating a ground station interface 
+- Include data visualization dashboard, Orbital trajectory displays, spacecraft attitude visualization with frames
+- Real-time updates
+> Test/verification: confirm that satellite communicates with the dashboard, ensure dashboard/interface is intuitive 
+
 ## GNC
 
 ## Vision
