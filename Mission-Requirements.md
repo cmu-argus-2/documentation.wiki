@@ -26,6 +26,12 @@ Maximum Mass: 3kg (subject to change based on dispenser/LP)
 
 > Measure using calipers (see CIFP)
 
+3. Material Specifications: Cube structure must be made from aluminum alloy. (Main structure and rails typically Aluminum 7075, 6061, 6082, 5005, 5052)
+External surfaces that contact dispenser rails should be hard anodized
+
+> Material certifications
+> Anodized surfaces are tested using digital multimeter
+
 ### Thermal
 
 1. Survive in a high-vacuum environment with a high temperatures
