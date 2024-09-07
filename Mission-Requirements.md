@@ -18,10 +18,7 @@
 1. Dimensions (1.5 U): 15cm x 15cm x 15cm
 Maximum Mass: 3kg (subject to change based on dispenser/LP)
 
-> Measurement in CAD + measurement after production
-- Mass properties measured in CAD + device measured on weighing scale
-CubeSat official procedure
-Measure using calipers
+> Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Measure using calipers
 
 
 
