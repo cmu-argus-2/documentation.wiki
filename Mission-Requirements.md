@@ -50,6 +50,16 @@ Edges of rails should be rounded to a radius of >1 mm,
 > Vibe Testing : Levels and duration defined by LP
 > TVAC Bakeout testing : Test specification determined by LP
 > Shock Testing : Test Specification determined by LP 
+
+7. Cubesats sharing a dispenser need a separating mechanism (separation spring guidelines detailed in 2.2.14 of CubeSat requirements)
+> Separation springs should have max force <6.7 N and stroke length >2.5mm
+> Spring requirements based on manufacturer
+> Tests/specific requirements dependent on dispenser
+
+8. Compatible with the ExoLaunch EXOpod Nova deployment system (Dispenser)
+> Type: Rail
+> Max volume: 12U
+> Traits: Access ports, additional mass, extended protrusions, X-Y constraint, Z constraint, -Z Additional Volume (“Tuna Can”).
 --
 
 --
@@ -86,8 +96,7 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 > Test/verification: TVAC cycling testing (optional) 
 
 --
-</body>
-</html>
+
 ## Embedded
 
 ## Comms/Ops
