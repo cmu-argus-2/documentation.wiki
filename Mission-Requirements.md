@@ -15,14 +15,15 @@
 
 ### Structure
 
-1. Requirement: Dimensions (1.5 U):
-15cm x 15cm x 15cm
+1. Requirement: 
+Dimensions (1.5 U): 15cm x 15cm x 15cm
 Maximum Mass: 3kg (subject to change based on dispenser/LP)
 
-> Test/Verification: Measurement in CAD + measurement after production
-Mass properties measured in CAD + device measured on weighing scale
-CubeSat official procedure: https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/61427114e437672c6d7ae677/1631744277134/CP-CIFP-2.0W+%28Public+Version%29.pdf 
-Measure using calipers
+> Test/Verification: 
+- Measurement in CAD + measurement after production
+- Mass properties measured in CAD + device measured on weighing scale
+- CubeSat official procedure: https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/61427114e437672c6d7ae677/1631744277134/CP-CIFP-2.0W+%28Public+Version%29.pdf 
+- Measure using calipers
 
 
 2. No components on the sides of the CubeSat can protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser)
