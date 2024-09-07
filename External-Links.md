@@ -2,6 +2,8 @@
 
 [NASA CubeSat 101](https://www.nasa.gov/wp-content/uploads/2017/03/nasa_csli_cubesat_101_508.pdf?emrc=05d3e2)
 
+[CubeSat Inspection and Fit-Check Procedure (CIFP)](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/61427114e437672c6d7ae677/1631744277134/CP-CIFP-2.0W+%28Public+Version%29.pdf)
+
 [NASA Outgassing Materials Database](https://outgassing.nasa.gov/)
 
 [General Environmental Verification Standard (GEVS)](https://standards.nasa.gov/sites/default/files/standards/GSFC/B/0/gsfc-std-7000b_signature_cycle_04_28_2021_fixed_links.pdf)
