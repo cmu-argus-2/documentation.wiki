@@ -120,6 +120,12 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 6. Ground station can receive at least 10 images in VGA resolution from satellite. 
 >Test/verification:
 
+7. LoRa radio transceiver capable of operating within the amateur radio frequency bands for CubeSats (UHF/VHF).
+> Test/verification: confirm LoRa transceiver can operate within the UHF/VHF frequency range.
+
+8. The communications subsystem shall achieve a minimum link margin of 3 dB between the cubesat and the ground station, accounting for free-space path loss, atmospheric losses, antenna gain, and power availability.
+> Test/verification: Confirm with calculated link budget
+
 ## GNC
 
 ## Vision
