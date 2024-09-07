@@ -25,9 +25,9 @@ CubeSat official procedure: https://static1.squarespace.com/static/5418c831e4b0f
 Measure using calipers
 
 
-2. Requirement
+2. No components on the sides of the CubeSat can protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser)
 
-> Test/Verification
+> Measure using calipers (see CIFP)
 
 ### Thermal
 
