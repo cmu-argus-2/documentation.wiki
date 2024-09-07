@@ -19,7 +19,7 @@
 Maximum Mass: 3kg (subject to change based on dispenser/LP)
 
 > Measurement in CAD + measurement after production
-Mass properties measured in CAD + device measured on weighing scale
+- Mass properties measured in CAD + device measured on weighing scale
 CubeSat official procedure
 Measure using calipers
 
