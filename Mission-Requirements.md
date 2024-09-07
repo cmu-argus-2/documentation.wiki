@@ -33,12 +33,24 @@ External surfaces that contact dispenser rails should be hard anodized
 > Anodized surfaces are tested using digital multimeter
 
 4. Rails: 
-- Rails have minimum width of 8.5mm, measured using calipers (see CIFP)
-- Surface roughness <1.6 µm, Typically met through Type III hard anodization
-- Edges of rails should be rounded to a radius of >1 mm,  met through engineering drawings & manufacturer certifications
+Rails have minimum width of 8.5mm
+> Measured using calipers (see CIFP)
+Surface roughness <1.6 µm, 
+> Typically met through Type III hard anodization
+Edges of rails should be rounded to a radius of >1 mm, 
+> Met through engineering drawings & manufacturer certifications
 - Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5 mm contact with neighboring rails
-- At least 75% of the rail should be in contact with the dispenser rails. 25% of the rails may be recessed, Measurement for this done in CAD
+- At least 75% of the rail should be in contact with the dispenser rails. 25% of the rails may be recessed. 
+> Measurement for this done in CAD
 
+5. Center of Gravity: CubeSat center of gravity should fall within ranges specified in Table 2 of CubeSat requirements. 
+> Measurement in CAD + measurement after production. CG/inertia testing at a metrology lab.
+--
+
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 - <html>
 <body>
