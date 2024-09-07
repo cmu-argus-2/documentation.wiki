@@ -105,6 +105,20 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 1. Operators shall obtain and provide documentation of proper licenses for use of radio frequencies per CDS 2.4.1.
 > Test/verification: confirm operators have the proper licenses
 
+2. Ground station costs less than $XX.
+> Test/verification: N/A
+
+3. Ground station is adjustable & precise. 
+> Test/verification: 
+
+4. Ground station is easy to set up and debug. 
+>Test/verification: 
+
+5. Ground station can transmit/receive XX amount of data to satellite. 
+>Test/verification: 
+
+6. Ground station can receive at least 10 images in VGA resolution from satellite. 
+>Test/verification:
 
 ## GNC
 
