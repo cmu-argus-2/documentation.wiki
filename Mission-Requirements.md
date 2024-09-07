@@ -58,10 +58,6 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 --
 
 
-</div></b><!--EndFragment-->
-</body>
-</html>
-
 ### Thermal
 
 1. Survive in a high-vacuum environment with a high temperatures
