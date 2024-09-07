@@ -28,6 +28,21 @@ Maximum Mass: 3kg (subject to change based on dispenser/LP)
 
 ### Thermal
 
+1. Survive in a high-vacuum environment with a high temperatures
+
+> Thermal Vacuum Bakeout Testing: Needs to show that the CubeSat was subjected to thermal and vacuum levels in accordance with the CubeSat-to-dispenser ICD requirements
+
+2.  Thermal range for spacecraft
+
+> Survival thermal range: -55℃-105℃
+> Acceptance thermal range: -40℃-75℃
+
+--
+
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 ## Embedded
 
 ## Comms/Ops
