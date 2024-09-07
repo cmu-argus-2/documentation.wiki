@@ -86,9 +86,6 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 > Test/verification: TVAC cycling testing (optional) 
 
 --
-
-
-</div></b><!--EndFragment-->
 </body>
 </html>
 ## Embedded
@@ -98,3 +95,5 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 ## GNC
 
 ## Vision
+
+</div></b><!--EndFragment-->
