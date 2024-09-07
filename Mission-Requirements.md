@@ -32,6 +32,25 @@ External surfaces that contact dispenser rails should be hard anodized
 > Material certifications
 > Anodized surfaces are tested using digital multimeter
 
+4. Rails: 
+- Rails have minimum width of 8.5mm, measured using calipers (see CIFP)
+- Surface roughness <1.6 µm, Typically met through Type III hard anodization
+- Edges of rails should be rounded to a radius of >1 mm,  met through engineering drawings & manufacturer certifications
+- Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5 mm contact with neighboring rails
+- At least 75% of the rail should be in contact with the dispenser rails. 25% of the rails may be recessed, Measurement for this done in CAD
+
+
+- <html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-85ba63b8-7fff-27e9-c1d8-94a4fe9858c2"><div dir="ltr" style="margin-left:0pt;" align="left">
+Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5 mm contact with neighboring rails
+--
+
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
 ### Thermal
 
 1. Survive in a high-vacuum environment with a high temperatures
