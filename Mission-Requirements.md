@@ -45,6 +45,13 @@ Edges of rails should be rounded to a radius of >1 mm,
 
 5. Center of Gravity: CubeSat center of gravity should fall within ranges specified in Table 2 of CubeSat requirements. 
 > Measurement in CAD + measurement after production. CG/inertia testing at a metrology lab.
+
+6. Testing 
+> Vibe Testing : Levels and duration defined by LP
+> TVAC Bakeout testing : Test specification determined by LP
+> Shock Testing : Test Specification determined by LP 
+--
+
 --
 
 </div></b><!--EndFragment-->
