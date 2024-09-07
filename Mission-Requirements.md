@@ -100,6 +100,9 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 ## Embedded
 
 ## Comms/Ops
+1. Operators shall obtain and provide documentation of proper licenses for use of radio frequencies per CDS 2.4.1.
+> Test/verification: confirm operators have the proper licenses
+
 
 ## GNC
 
