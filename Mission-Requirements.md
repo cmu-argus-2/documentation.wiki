@@ -123,6 +123,8 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 6. The CubeSat shall generate all necessary voltage rails for powering features.
 
+> Measure the output of all generated voltage rails, such as 3.3V, 5V, and 12V, to verify that each voltage is within the specified tolerance range. Testing should ensure that these voltages remain stable under various load conditions during operation.
+
 7. The CubeSat shall enable and disable individual power consuming elements of the CubeSat.
 
 8. The CubeSat shall monitor the power consumption of each individual power consuming element.
