@@ -111,7 +111,11 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 3. The CubeSat shall maintain the battery in safe voltage windows.
 
+> The battery voltage will be continuously measured and compared to the recommended voltage range.
+
 4. The CubeSat shall maintain the battery in safe temperature windows.
+
+> The battery temperature will be continuously measured and compared to the recommended temperature range.
 
 5. The CubeSat shall have the minimum sized battery to power all operational modes.
 
@@ -134,16 +138,10 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 2. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms.
 
 4. The CubeSat shall implement a software watchdog.
-> Trigger failure condition manually (i.e. no response for X cycles), and ensure that software catches the failure condition.
 
 5. The CubeSat shall control the camera systems. 
-> Verify with Vision what functionality is needed.
-> Provide power to camera.
-> Interface with/write drivers.
 
-6. The CubeSat shall be able to interface with all required avionics.
-> Integration testing with all systems.
-> Endurance Test system over time.
+6. The CubeSat shall be able to interface with all required avionics
 
 ### Hardware
 
