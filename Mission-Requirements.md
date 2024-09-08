@@ -99,6 +99,55 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 ## Embedded
 
+### Power
+
+1. The CubeSat shall source more power than consumed by the system as a whole.
+
+2. The CubeSat shall contain solar panels that can safely charge the CubeSat’s battery.
+
+3. The CubeSat shall maintain the battery in safe voltage windows.
+
+4. The CubeSat shall maintain the battery in safe temperature windows.
+
+5. The CubeSat shall have the minimum sized battery to power all operational modes.
+
+6. The CubeSat shall generate all necessary voltage rails for powering features.
+
+7. The CubeSat shall enable and disable individual power consuming elements of the CubeSat.
+
+8. The CubeSat shall monitor the power consumption of each individual power consuming element.
+
+9. The CubeSat shall have necessary over-current protection devices.
+
+10. The CubeSat shall monitor power consumption within an acceptable tolerance.
+
+11. The CubeSat shall regulate power consumption within an acceptable tolerance.
+
+### Software
+
+1. The CubeSat software shall employ redundant software practices.
+
+2. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms.
+
+4. The CubeSat shall implement a software watchdog.
+
+5. The CubeSat shall control the camera systems. 
+
+6. The CubeSat shall be able to interface with all required avionics
+
+### Hardware
+
+1. All components within the CubeSat shall remain securely fixed in place during launch, ejection, and operation.
+
+2. The CubeSat shall have backup hardware that can work individually away from the main hardware.
+
+3. The CubeSat shall be able to operate within all specified temperature ranges.
+
+4. The CubeSat shall implement a hardware watchdog.
+
+5. The CubeSat shall implement all required avionics 
+
+
 ## Comms/Ops
 
 ### Communication
