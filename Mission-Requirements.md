@@ -156,6 +156,7 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 5. The CubeSat shall implement all required avionics 
 
+> Individually test each avionics component (e.g., GPS, magnetometer, gyroscopes) by feeding in known inputs or simulated conditions and comparing the output to expected results.
 
 ## Comms/Ops
 
