@@ -165,6 +165,8 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 3. The CubeSat shall be able to operate within all specified temperature ranges.
 
+> The CubeSat will be placed in a thermal vacuum chamber, whose temperature is cycled through the specified operational temperature extremes, both high and low. The CubeSat is powered on, and key systems are operated during the temperature cycling to ensure functionality. After completing the temperature cycles, data is collected to confirm that all subsystems remained operational and no components malfunctioned due to the temperature stress.
+
 4. The CubeSat shall implement a hardware watchdog.
 
 > Write a test routine that deliberately causes the CubeSat’s main processor to stop responding for a duration longer than the watchdog timeout (e.g., 10 seconds). Verify that the watchdog successfully triggers a system reset within the defined timeout period. Watchdog Fault Injection: Simulate multiple system faults like software hangs or infinite loops in different subsystems (e.g., communication, power control) and confirm that the watchdog activates correctly, resetting the system to restore normal operation.
