@@ -161,6 +161,8 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 1. All components within the CubeSat shall remain securely fixed in place during launch, ejection, and operation.
 
+> The CubeSat will be mounted on a vibration table and random vibration will be applied across three axes (X, Y, Z) at the specified levels and frequencies for a duration mimicking the launch environment. After testing, the CubeSat is visually inspected, and fasteners and mounting points are checked for signs of loosening, displacement, or damage.
+
 2. The CubeSat shall have backup hardware that can work individually away from the main hardware.
 
 3. The CubeSat shall be able to operate within all specified temperature ranges.
