@@ -133,15 +133,14 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 ### Software
 
-1. The CubeSat software shall employ redundant software practices.
+1. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms.
+> Verification/Test: Peer reviews, unit testing, full system tests. 
 
-2. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms.
+2. The CubeSat shall implement a software watchdog.
 
-4. The CubeSat shall implement a software watchdog.
+3. The CubeSat shall control the camera systems. 
 
-5. The CubeSat shall control the camera systems. 
-
-6. The CubeSat shall be able to interface with all required avionics
+4. The CubeSat shall be able to interface with all required avionics
 
 ### Hardware
 
