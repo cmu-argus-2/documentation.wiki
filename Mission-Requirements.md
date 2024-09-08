@@ -119,6 +119,8 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 5. The CubeSat shall have the minimum sized battery to power all operational modes.
 
+> Calculate the power consumption of the CubeSat based on the operational profiles of all components. Determine power consumption for the best-case, average-case, and worst-case scenarios. The battery will be subjected to tests under all three scenarios to ensure that the minimum-sized battery can supply sufficient power and maintain the CubeSat's functionality.
+
 6. The CubeSat shall generate all necessary voltage rails for powering features.
 
 7. The CubeSat shall enable and disable individual power consuming elements of the CubeSat.
@@ -152,7 +154,7 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 4. The CubeSat shall implement a hardware watchdog.
 
-> Write a test routine that deliberately causes the CubeSat’s main processor to stop responding for a duration longer than the watchdog timeout (e.g., 10 seconds). Verify that the watchdog successfully triggers a system reset within the defined timeout period. Simulate multiple system faults like software hangs or infinite loops in different subsystems (e.g., communication, power control) and confirm that the watchdog activates correctly, resetting the system to restore normal operation.
+> Write a test routine that deliberately causes the CubeSat’s main processor to stop responding for a duration longer than the watchdog timeout (e.g., 10 seconds). Verify that the watchdog successfully triggers a system reset within the defined timeout period. Watchdog Fault Injection: Simulate multiple system faults like software hangs or infinite loops in different subsystems (e.g., communication, power control) and confirm that the watchdog activates correctly, resetting the system to restore normal operation.
 
 5. The CubeSat shall implement all required avionics 
 
