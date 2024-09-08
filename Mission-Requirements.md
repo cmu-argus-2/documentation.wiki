@@ -130,7 +130,7 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 > Test if certain data captured by sensors in the system can shutdown and reactivate desired power consuming elements.
 
 8. The CubeSat shall monitor the power consumption of each individual power consuming element.
-> Mannually measure the voltage and curre
+> Mannually measure the voltage and current for each individual component with multimeter to see if they match up with the data read by microcontroller.
 
 9. The CubeSat shall have necessary over-current protection devices.
 
