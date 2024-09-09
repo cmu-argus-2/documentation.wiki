@@ -36,8 +36,8 @@ Surface roughness <1.6 µm,
 > Typically met through Type III hard anodization
 The edges of the rails shall have a minimum radius of 1 mm. 
 > Met through engineering drawings & manufacturer certifications
-- The ends of the rails on the +/- Z face shall have a minimum surface area of 6.5 mm x 6.5 mm in contact with neighboring rails.
-- At least 75% of the rail shall be in contact with the dispenser rails. 25% of the rails may be recessed. 
+The ends of the rails on the +/- Z face shall have a minimum surface area of 6.5 mm x 6.5 mm in contact with neighboring rails.
+At least 75% of the rail shall be in contact with the dispenser rails. 25% of the rails may be recessed. 
 > Measurement for this done in CAD
 
 5. The CubeSat center of gravity shall fall within ranges specified in Table 2 of CubeSat requirements. 
