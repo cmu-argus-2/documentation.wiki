@@ -15,19 +15,19 @@
 
 ### Structure
 
-1. Dimensions (1.5 U): 15cm x 15cm x 15cm
-Maximum Mass: 3kg (subject to change based on dispenser/LP)
+1. The spacecraft frame shall follow the following dimensioning scheme (1.5 U): 15cm x 15cm x 15cm.
+The mass of the spacecraft shall not exceed: 3kg (subject to change based on dispenser/LP)
 
 > Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Measure using calipers
 
 
 
-2. No components on the sides of the CubeSat can protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser)
+2. No components on the sides of the CubeSat shall protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser)
 
 > Measure using calipers (see CIFP)
 
-3. Material Specifications: Cube structure must be made from aluminum alloy. (Main structure and rails typically Aluminum 7075, 6061, 6082, 5005, 5052)
-External surfaces that contact dispenser rails should be hard anodized
+3. The CubeSat structure shall be made from aluminum alloy. (Main structure and rails typically Aluminum 7075, 6061, 6082, 5005, 5052)
+External surfaces that contact dispenser rails shall be hard anodized.
 
 > Material certifications
 > Anodized surfaces are tested using digital multimeter
