@@ -223,9 +223,9 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 > Test/verification:
 
 ### Orbit Dynamics
-The spacecraft shall be capable of obtaining “ground truth” position estimates with absolute position errors less than 1km.
+5. The spacecraft shall be capable of obtaining “ground truth” position estimates with absolute position errors less than 1km.
 > Test/verification:
-The spacecraft shall maintain its orbital altitude in a sun-synchronous orbit.
+6. The spacecraft shall maintain its orbital altitude in a sun-synchronous orbit.
 > Test/verification:
 
 
