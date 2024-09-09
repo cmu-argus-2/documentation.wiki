@@ -15,35 +15,32 @@
 
 ### Structure
 
-1. The spacecraft frame shall follow the following dimensioning scheme (1.5 U): 15cm x 15cm x 15cm.
-The mass of the spacecraft shall not exceed 3kg (subject to change based on dispenser/LP)
+1. The CubeSat shall fit within the 1.5U dimensional requirements of a 10 cm x 10 cm x 17 cm prism and shall weigh a maximum of 3 kg (subject to change based on the dispenser).
 
 > Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Measure using calipers
 
-
-
 2. No components on the sides of the CubeSat shall protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser)
 
-> Measure using calipers (see CIFP)
+> Any protrusions will be dimensioned carefully in CAD and compliance will be verified on the final build using calipers (see CIFP)
 
-3. The CubeSat structure shall be made from aluminum alloy. (Main structure and rails typically Aluminum 7075, 6061, 6082, 5005, 5052)
-External surfaces that contact dispenser rails shall be hard anodized.
+3. The CubeSat structure should be made from aluminum alloy. (Main structure and rails typically Aluminum 7075, 6061, 6082, 5005, 5052)
+External surfaces that contact dispenser rails should be hard anodized.
 
 > Material certifications
 > Anodized surfaces are tested using digital multimeter
 
 4. Rails: 
-Rails have minimum width of 8.5mm
+The CubeSat rails shall have minimum width of 8.5mm.
 > Measured using calipers (see CIFP)
 Surface roughness <1.6 µm, 
 > Typically met through Type III hard anodization
-Edges of rails should be rounded to a radius of >1 mm, 
+The edges of the rails shall have a minimum radius of 1 mm. 
 > Met through engineering drawings & manufacturer certifications
-- Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5 mm contact with neighboring rails
-- At least 75% of the rail should be in contact with the dispenser rails. 25% of the rails may be recessed. 
+- The ends of the rails on the +/- Z face shall have a minimum surface area of 6.5 mm x 6.5 mm in contact with neighboring rails.
+- At least 75% of the rail shall be in contact with the dispenser rails. 25% of the rails may be recessed. 
 > Measurement for this done in CAD
 
-5. Center of Gravity: CubeSat center of gravity should fall within ranges specified in Table 2 of CubeSat requirements. 
+5. The CubeSat center of gravity shall fall within ranges specified in Table 2 of CubeSat requirements. 
 > Measurement in CAD + measurement after production. CG/inertia testing at a metrology lab.
 
 6. Testing 
