@@ -29,31 +29,32 @@ External surfaces that contact dispenser rails should be hard anodized.
 > Material certifications
 > Anodized surfaces are tested using digital multimeter
 
-4. Rails: 
-The CubeSat rails shall have minimum width of 8.5mm.
-> Measured using calipers (see CIFP)
-Surface roughness <1.6 µm, 
+4. The CubeSat rails shall have minimum width of 8.5mm.
+> Measured using calipers (see CIFP) Surface roughness <1.6 µm, 
 > Typically met through Type III hard anodization
-4a. The edges of the rails shall have a minimum radius of 1 mm. 
+
+5. The edges of the rails shall have a minimum radius of 1 mm. 
 > Met through engineering drawings & manufacturer certifications
-4b. The ends of the rails on the +/- Z face shall have a minimum surface area of 6.5 mm x 6.5 mm in contact with neighboring rails.
-4c. At least 75% of the rail shall be in contact with the dispenser rails. 25% of the rails may be recessed. 
+
+6. The rails of the CubeSat shall have a minimum surface area of 6.5mm x 6.5mm contact with neighboring rails.
+
+7. The CubeSat Rail shall have at least 75% contact with the dispenser rails and 25% of the rails may be recessed.
 > Measurement for this done in CAD
 
-5. The CubeSat center of gravity shall fall within ranges specified in Table 2 of CubeSat requirements. 
-> Measurement in CAD + measurement after production. CG/inertia testing at a metrology lab.
+8. The center of gravity of the CubeSat shall fall within +/- 2 cm of the X and Y axes and +/- 3 cm of the Z axes, measured from the geometric center of each axis.
 
-6. Testing 
-> Vibe Testing : Levels and duration defined by LP
-> TVAC Bakeout testing : Test specification determined by LP
-> Shock Testing : Test Specification determined by LP 
+9. The CubeSat shall pass random vibration testing.
 
-7. Cubesats sharing a dispenser need a separating mechanism (separation spring guidelines detailed in 2.2.14 of CubeSat requirements)
+10. The CubeSat shall pass thermal bakeout testing. The CubeSat shall have a Total Mass Loss (TML) of less than or equal to 1.0%.The CubeSat materials shall have a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%. 
+
+11. The CubeSat shall pass shock testing.
+
+12. The CubeSat shall have a separation mechanism to detach from other CubeSats sharing the dispenser space. (separation spring guidelines detailed in 2.2.14 of CubeSat requirements).
 > Separation springs should have max force <6.7 N and stroke length >2.5mm
 > Spring requirements based on manufacturer
 > Tests/specific requirements dependent on dispenser
 
-8. Compatible with the ExoLaunch EXOpod Nova deployment system (Dispenser)
+11. The CubeSat structure shall be compatible with the ExoLaunch EXOpod Nova development system (dispenser). 
 > Type: Rail
 > Max volume: 12U
 > Traits: Access ports, additional mass, extended protrusions, X-Y constraint, Z constraint, -Z Additional Volume (“Tuna Can”).
