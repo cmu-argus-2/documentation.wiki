@@ -90,7 +90,7 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 4. CubeSat shall handle the vacuum and temperature range without being damaged.
 
-> The CubeSat should pass the Thermal Vacuum Bakeout Testing. 
+> The CubeSat should pass the TVAC cycling testing. 
 
 --
 
