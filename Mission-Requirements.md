@@ -224,6 +224,9 @@ External surfaces that contact dispenser rails should be hard anodized.
 6. The spacecraft shall be able to estimate the Earth's magnetic field to within xx Teslas.
 > Test/verification: to be validated through simulation.
 
+7. The spacecraft shall be able to point itself within xxx degrees towards the sun
+> Test/verification: To be validated through simulation.
+
 ### Orbit Dynamics
 7. The spacecraft shall be capable of obtaining “ground truth” position estimates with absolute position errors less than 1km.
 > Test/verification: to be validated through simulation.
