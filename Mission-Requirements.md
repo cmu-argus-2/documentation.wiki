@@ -231,4 +231,7 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 ## Vision
 
+7. The spacecraft shall downlink at least 10 images of the Earth in at least VGA (640x480) resolution.
+
+
 </div></b><!--EndFragment-->
