@@ -152,7 +152,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 2. The CubeSat shall have backup hardware that can work individually away from the main hardware.
 
-> Redundant critical subsystems like power management, communication, and control can be established by integrating additional components on the PyCubed board or through modular attachments. The PyCubed platform supports this with its watchdog timers and MRAM, which ensure that backup systems remain operational even if primary systems fail. The backup hardware will be programmed using CircuitPython, allowing autonomous switchover upon detecting primary system failures. This can be tested by simulating failures and ensuring the backup hardware takes over seamlessly while maintaining core CubeSat functions, such as communication and attitude control.
+> Integrate redundant components for critical functions such as power, communication, and control using PyCubed. PyCubed's watchdog timers and MRAM can be used to ensure that backup systems remain operational even if primary systems fail. The backup hardware can be programmed using CircuitPython, allowing autonomous switchover upon detecting primary system failures. This can be tested by simulating failures and ensuring the backup hardware takes over seamlessly while maintaining core CubeSat functions, such as communication and attitude control.
 
 3. The CubeSat shall be able to operate within all specified temperature ranges.
 
