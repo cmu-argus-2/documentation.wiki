@@ -198,6 +198,10 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 ## GNC
 
+### Operations
+1. The spacecraft's operational lifetime must be at least 3 years, and no more than 25 years.
+> Test/verification: to be validated through simulation.
+
 ### Attitude Dynamics
 1. The spacecraft shall determine its current angular velocity to within xxx deg/sec.
 > Test/verification: to be validated through simulation.
@@ -208,8 +212,6 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 4. The spacecraft shall be able to estimate its attitude to within x degrees.
 > Test/verification: to be validated through simulation.
 5. The spacecraft shall be able to estimate the Earth's magnetic field to within xx Teslas.
-> Test/verification: to be validated through simulation.
-6. The spacecraft's operational lifetime must be at least 3 years, and no more than 25 years.
 > Test/verification: to be validated through simulation.
 
 ### Orbit Dynamics
