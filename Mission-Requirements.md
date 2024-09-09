@@ -133,10 +133,13 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 > Mannually measure the voltage and current for each individual component with multimeter to see if they match up with the data read by microcontroller.
 
 9. The CubeSat shall have necessary over-current protection devices.
+> Manually trip the circuit to ensure the protection device is correctly protecting the circuit. This can be done with a current injection test.
 
 10. The CubeSat shall monitor power consumption within an acceptable tolerance.
+> Verify power consumption data from telemetry with data from multimeters and ensure it is within the acceptable range of tolerance. 
 
 11. The CubeSat shall regulate power consumption within an acceptable tolerance.
+> Verify the power consumption is regulated during ground testing by putting the CubeSat in different operation modes. Stress test the CubeSat to go beyond nominal power consumption to verify watchdog correctly resets the CubeSat.
 
 ### Software
 
