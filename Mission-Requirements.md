@@ -67,7 +67,6 @@ External surfaces that contact dispenser rails should be hard anodized.
 - <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-85ba63b8-7fff-27e9-c1d8-94a4fe9858c2"><div dir="ltr" style="margin-left:0pt;" align="left">
-Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5 mm contact with neighboring rails
 --
 
 
@@ -75,7 +74,7 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 1. The CubeSat shall survive in a high-vacuum environment with high temperatures in accordance with the CubeSat-to-dispenser.
 
-> The CubeSat shall pass the Thermal Vacuum Bakeout Testing. 
+> The CubeSat shall pass thermal bakeout testing. 
 
 
 2. CubeSat shall handle the vacuum and temperature range without being damaged.
