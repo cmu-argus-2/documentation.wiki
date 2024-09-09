@@ -68,6 +68,7 @@ At least 75% of the rail shall be in contact with the dispenser rails. 25% of th
 - <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-85ba63b8-7fff-27e9-c1d8-94a4fe9858c2"><div dir="ltr" style="margin-left:0pt;" align="left">
+Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5 mm contact with neighboring rails
 --
 
 
@@ -77,17 +78,8 @@ At least 75% of the rail shall be in contact with the dispenser rails. 25% of th
 
 > The CubeSat shall pass the Thermal Vacuum Bakeout Testing. 
 
-2.  Thermal range for spacecraft
 
-> Survival thermal range: -55℃-105℃
-
-> Acceptance thermal range: -40℃-75℃
-
-3. Heating dissipation
-
-> Typical conduction contact area 7.97 cm²
-
-4. CubeSat shall handle the vacuum and temperature range without being damaged.
+2. CubeSat shall handle the vacuum and temperature range without being damaged.
 
 > The CubeSat should pass the TVAC cycling testing. 
 
