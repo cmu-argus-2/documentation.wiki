@@ -88,9 +88,9 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 > Typical conduction contact area 7.97 cm²
 
-4. Make sure CubeSat can handle the vacuum and temperature range without being damaged
+4. CubeSat shall handle the vacuum and temperature range without being damaged.
 
-> Test/verification: TVAC cycling testing (optional) 
+> The CubeSat should pass the Thermal Vacuum Bakeout Testing. 
 
 --
 
