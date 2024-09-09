@@ -16,7 +16,7 @@
 ### Structure
 
 1. The spacecraft frame shall follow the following dimensioning scheme (1.5 U): 15cm x 15cm x 15cm.
-The mass of the spacecraft shall not exceed: 3kg (subject to change based on dispenser/LP)
+The mass of the spacecraft shall not exceed 3kg (subject to change based on dispenser/LP)
 
 > Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Measure using calipers
 
