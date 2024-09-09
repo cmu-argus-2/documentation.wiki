@@ -184,11 +184,14 @@ External surfaces that contact dispenser rails should be hard anodized.
 5. Ground station can receive at least 10 images in VGA resolution from satellite. 
 >Test/verification: test on the ground that ground station can receive at least 10 images in VGA resolution 
 
-6. LoRa radio transceiver capable of operating within the amateur radio frequency bands for CubeSats (UHF/VHF).
-> Test/verification: confirm LoRa transceiver can operate within the UHF/VHF frequency range.
+6. LoRa radio transceiver capable of operating within the 915MHz frequency bands for CubeSats (UHF/VHF).
+> Test/verification: Build a ground station using Raspberry Pi and confirm LoRa transceiver can send and receive data effectively. 
 
 7. The communications subsystem shall achieve a minimum link margin of 3 dB between the cubesat and the ground station, accounting for free-space path loss, atmospheric losses, antenna gain, and power availability.
 > Test/verification: Confirm with calculated link budget
+
+8. Come up with a robust protocol for communication between satellite and ground station to send and receive messages effectively.
+> Test/verification: Sends packets back and forth with acknowledgement. 
 
 ### Operations
 1. Designing and creating a ground station interface 
