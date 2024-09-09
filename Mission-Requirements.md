@@ -45,16 +45,14 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 9. The CubeSat shall pass random vibration testing.
 
-10. The CubeSat shall pass thermal bakeout testing. The CubeSat shall have a Total Mass Loss (TML) of less than or equal to 1.0%.The CubeSat materials shall have a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%. 
+10. The CubeSat shall pass shock testing.
 
-11. The CubeSat shall pass shock testing.
-
-12. The CubeSat shall have a separation mechanism to detach from other CubeSats sharing the dispenser space. (separation spring guidelines detailed in 2.2.14 of CubeSat requirements).
+11. The CubeSat shall have a separation mechanism to detach from other CubeSats sharing the dispenser space. (separation spring guidelines detailed in 2.2.14 of CubeSat requirements).
 > Separation springs should have max force <6.7 N and stroke length >2.5mm
 > Spring requirements based on manufacturer
 > Tests/specific requirements dependent on dispenser
 
-11. The CubeSat structure shall be compatible with the ExoLaunch EXOpod Nova development system (dispenser). 
+12. The CubeSat structure shall be compatible with the ExoLaunch EXOpod Nova development system (dispenser). 
 > Type: Rail
 > Max volume: 12U
 > Traits: Access ports, additional mass, extended protrusions, X-Y constraint, Z constraint, -Z Additional Volume (“Tuna Can”).
@@ -76,8 +74,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > The CubeSat shall pass thermal bakeout testing. 
 
-
-2. CubeSat shall handle the vacuum and temperature range without being damaged.
+2. The CubeSat shall handle the vacuum and temperature range without being damaged.
 
 > The CubeSat should pass the TVAC cycling testing. 
 
