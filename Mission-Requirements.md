@@ -190,21 +190,18 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 > Test/verification: N/A
 
 3. Ground station is adjustable & precise. 
-> Test/verification: 
+> Test/verification: repeatability tests (?)
 
-4. Ground station is easy to set up and debug. 
->Test/verification: 
+4. Ground station can transmit XX amount of data to satellite. 
+>Test/verification: test on the ground that ground station can transmit XX data to satellite 
 
-5. Ground station can transmit/receive XX amount of data to satellite. 
->Test/verification: 
+5. Ground station can receive at least 10 images in VGA resolution from satellite. 
+>Test/verification: test on the ground that ground station can receive at least 10 images in VGA resolution 
 
-6. Ground station can receive at least 10 images in VGA resolution from satellite. 
->Test/verification:
-
-7. LoRa radio transceiver capable of operating within the amateur radio frequency bands for CubeSats (UHF/VHF).
+6. LoRa radio transceiver capable of operating within the amateur radio frequency bands for CubeSats (UHF/VHF).
 > Test/verification: confirm LoRa transceiver can operate within the UHF/VHF frequency range.
 
-8. The communications subsystem shall achieve a minimum link margin of 3 dB between the cubesat and the ground station, accounting for free-space path loss, atmospheric losses, antenna gain, and power availability.
+7. The communications subsystem shall achieve a minimum link margin of 3 dB between the cubesat and the ground station, accounting for free-space path loss, atmospheric losses, antenna gain, and power availability.
 > Test/verification: Confirm with calculated link budget
 
 ### Operations
