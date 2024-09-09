@@ -15,7 +15,7 @@
 
 ### Structure
 
-1. The CubeSat shall fit within the 1.5U dimensional requirements of a 10 cm x 10 cm x 17 cm prism and shall weigh a maximum of 3 kg (subject to change based on the dispenser).
+1. The CubeSat shall follow all dimensional requirements pertaining to either a 1U or 1.5U craft, depending on final team selection. (E.g., a 1.5U CubeSat must fit within a 10 cm x 10 cm x 17 cm prism and shall weigh a maximum of 3 kg (subject to change based on the dispenser).
 
 > Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Measure using calipers
 
@@ -34,10 +34,10 @@ The CubeSat rails shall have minimum width of 8.5mm.
 > Measured using calipers (see CIFP)
 Surface roughness <1.6 µm, 
 > Typically met through Type III hard anodization
-The edges of the rails shall have a minimum radius of 1 mm. 
+4a. The edges of the rails shall have a minimum radius of 1 mm. 
 > Met through engineering drawings & manufacturer certifications
-The ends of the rails on the +/- Z face shall have a minimum surface area of 6.5 mm x 6.5 mm in contact with neighboring rails.
-At least 75% of the rail shall be in contact with the dispenser rails. 25% of the rails may be recessed. 
+4b. The ends of the rails on the +/- Z face shall have a minimum surface area of 6.5 mm x 6.5 mm in contact with neighboring rails.
+4c. At least 75% of the rail shall be in contact with the dispenser rails. 25% of the rails may be recessed. 
 > Measurement for this done in CAD
 
 5. The CubeSat center of gravity shall fall within ranges specified in Table 2 of CubeSat requirements. 
