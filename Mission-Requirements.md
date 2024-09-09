@@ -68,7 +68,6 @@ At least 75% of the rail shall be in contact with the dispenser rails. 25% of th
 - <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-85ba63b8-7fff-27e9-c1d8-94a4fe9858c2"><div dir="ltr" style="margin-left:0pt;" align="left">
-Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5 mm contact with neighboring rails
 --
 
 
