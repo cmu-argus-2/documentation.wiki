@@ -74,9 +74,9 @@ Ends of rails on the +/- Z face should have minimum surface area of 6.5 mm x 6.5
 
 ### Thermal
 
-1. Survive in a high-vacuum environment with a high temperatures
+1. The CubeSat shall survive in a high-vacuum environment with high temperatures in accordance with the CubeSat-to-dispenser.
 
-> Test/Verification: Thermal Vacuum Bakeout Testing. Needs to show that the CubeSat was subjected to thermal and vacuum levels in accordance with the CubeSat-to-dispenser ICD requirements
+> The CubeSat shall pass the Thermal Vacuum Bakeout Testing. 
 
 2.  Thermal range for spacecraft
 
