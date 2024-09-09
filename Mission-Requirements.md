@@ -45,14 +45,16 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 9. The CubeSat shall pass random vibration testing.
 
-10. The CubeSat shall pass shock testing.
+10. The CubeSat shall pass thermal bakeout testing. The CubeSat shall have a Total Mass Loss (TML) of less than or equal to 1.0%.The CubeSat materials shall have a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%. 
 
-11. The CubeSat shall have a separation mechanism to detach from other CubeSats sharing the dispenser space. (separation spring guidelines detailed in 2.2.14 of CubeSat requirements).
+11. The CubeSat shall pass shock testing.
+
+12. The CubeSat shall have a separation mechanism to detach from other CubeSats sharing the dispenser space. (separation spring guidelines detailed in 2.2.14 of CubeSat requirements).
 > Separation springs should have max force <6.7 N and stroke length >2.5mm
 > Spring requirements based on manufacturer
 > Tests/specific requirements dependent on dispenser
 
-12. The CubeSat structure shall be compatible with the ExoLaunch EXOpod Nova development system (dispenser). 
+11. The CubeSat structure shall be compatible with the ExoLaunch EXOpod Nova development system (dispenser). 
 > Type: Rail
 > Max volume: 12U
 > Traits: Access ports, additional mass, extended protrusions, X-Y constraint, Z constraint, -Z Additional Volume (“Tuna Can”).
@@ -74,7 +76,8 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > The CubeSat shall pass thermal bakeout testing. 
 
-2. The CubeSat shall handle the vacuum and temperature range without being damaged.
+
+2. CubeSat shall handle the vacuum and temperature range without being damaged.
 
 > The CubeSat should pass the TVAC cycling testing. 
 
@@ -202,25 +205,33 @@ External surfaces that contact dispenser rails should be hard anodized.
 ### Attitude Dynamics
 1. The spacecraft shall determine its current angular velocity to within xxx deg/sec.
 > Test/verification: to be validated through simulation.
+
 2. The spacecraft shall reduce its angular velocity to less than 3 deg/sec in at most 48 hours.
 > Test/verification: to be validated through simulation.
+
 3. Attitude controller shall meet stability criteria of 6 dB gain and 30 deg phase margin.
 > Test/verification: to be validated through simulation.
-4. The spacecraft shall be able to estimate its attitude to within x degrees.
+
+4. The spacecraft shall be able enter a "coarse" estimation mode with an attitude estimation error of less than 5 degrees.
 > Test/verification: to be validated through simulation.
-5. The spacecraft shall be able to estimate the Earth's magnetic field to within xx Teslas.
+
+5. The spacecraft shall be able to enter a "fine" estimation mode with an attitude estimation error of less than 1 degree.
+> Test/verification: to be validated through simulation.
+
+6. The spacecraft shall be able to estimate the Earth's magnetic field to within xx Teslas.
 > Test/verification: to be validated through simulation.
 
 ### Orbit Dynamics
-5. The spacecraft shall be capable of obtaining “ground truth” position estimates with absolute position errors less than 1km.
+7. The spacecraft shall be capable of obtaining “ground truth” position estimates with absolute position errors less than 1km.
 > Test/verification: to be validated through simulation.
-6. The spacecraft shall maintain its orbital altitude in a sun-synchronous orbit.
+
+8. The spacecraft shall maintain its orbital altitude in a sun-synchronous orbit.
 > Test/verification: to be validated through simulation.
 
 
 ## Vision
 
-7. The spacecraft shall downlink at least 10 images of the Earth in at least VGA (640x480) resolution.
+1. The spacecraft shall downlink at least 10 images of the Earth in at least VGA (640x480) resolution.
 
 
 </div></b><!--EndFragment-->
