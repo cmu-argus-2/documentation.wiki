@@ -248,4 +248,8 @@ External surfaces that contact dispenser rails should be hard anodized.
 1. The camera unit shall require at most TODO TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
 > These are stored in batches so that the Jetson can batch process these images.
 
+### Downlink
+1. The spacecraft shall downlink at least 10 VGA () images of _various_ regions on Earth in which the Earth occupies at least 75% of the image.
+> This is to ensure that the images are interesting and don't mostly contain empty space.
+
 </div></b><!--EndFragment-->
