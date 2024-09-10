@@ -247,7 +247,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 2. The model shall pass 100 terrestrial features (with ECEF 3D pixel correspondence) to the GNC team for orbit determination.
 
-3. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, for example, and will correct or throw out images that are unusable.
+3. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
 > Need to come up with a metric that identifies "usable" images.
 
 ### Power & Storage
