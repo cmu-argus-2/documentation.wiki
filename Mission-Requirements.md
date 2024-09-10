@@ -249,7 +249,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 > These are stored in batches so that the Jetson can batch process these images.
 
 ### Downlink
-1. The spacecraft shall downlink at least 10 VGA () images of _various_ regions on Earth in which the Earth occupies at least 75% of the image.
+1. The spacecraft shall downlink at least 10 VGA (640x480) images of _various_ regions on Earth in which the Earth occupies at least 75% of the image.
 > This is to ensure that the images are interesting and don't mostly contain empty space.
 
 </div></b><!--EndFragment-->
