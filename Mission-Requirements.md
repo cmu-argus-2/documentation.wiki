@@ -234,7 +234,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ## Vision
 
-1. The spacecraft shall downlink at least 10 images of the Earth in at least VGA (640x480) resolution.
+1. The machine learning model will provide terrestrial localization (in ECEF coordinates along with the #D pixel correspondences) with at most 1 km mean absolute error.
 
 
 </div></b><!--EndFragment-->
