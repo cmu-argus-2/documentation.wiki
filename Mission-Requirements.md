@@ -236,9 +236,10 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ### Camera Hardware & Calibration
 1. The spacecraft shall generate blur-free images when tumbling at rates below 3 deg/sec.
-> Will test with rotational blur (i.e. for nadir-pointing and sun-pointing) using a global shutter camera (rather than a rolling shutter camera to minimize risk of blur)
+> Verification/test: Will test with rotational blur (i.e. for nadir-pointing and sun-pointing) using a global shutter camera (rather than a rolling shutter camera to minimize risk of blur) before deployment.
 
 2. The weight of the camera shall not exceed TODO kg.
+> Verification/test: Weighing scale.
 
 ### Machine Learning Model for Feature Recognition
 1. The model shall provide terrestrial localization (in ECEF coordinates along with the #D pixel correspondences) with at most 1 km mean absolute error.
