@@ -248,7 +248,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 2. The model shall pass 100 terrestrial features (with ECEF 3D pixel correspondence) to the GNC team for orbit determination.
 
 3. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
-> Need to come up with a metric that identifies "usable" images.
+> Laplacian Variance: A common method to detect blur is by computing the variance of the Laplacian of the image. Low variance indicates a blurred image.
 
 ### Power & Storage
 1. The camera unit shall require at most TODO TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
