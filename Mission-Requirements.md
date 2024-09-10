@@ -231,9 +231,6 @@ External surfaces that contact dispenser rails should be hard anodized.
 7. The spacecraft shall be capable of obtaining “ground truth” position estimates with absolute position errors less than 1km.
 > Test/verification: to be validated through simulation.
 
-8. The spacecraft shall maintain its orbital altitude in a sun-synchronous orbit.
-> Test/verification: to be validated through simulation.
-
 
 ## Vision
 
