@@ -239,8 +239,13 @@ External surfaces that contact dispenser rails should be hard anodized.
 > Will use a global shutter camera to achieve this.
 
 ### Machine Learning Model for Feature Recognition
-1. The machine learning model will provide terrestrial localization (in ECEF coordinates along with the #D pixel correspondences) with at most 1 km mean absolute error.
+1. The machine learning model shall provide terrestrial localization (in ECEF coordinates along with the #D pixel correspondences) with at most 1 km mean absolute error.
 > To be passed to the GNC team.
 
+2. The machine learning model will pass 100 terrestrial features (with localization) to the GNC team for orbit determination.
+
+### Power & Storage
+1. The camera unit shall require at most TODO TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
+> These are stored in batches so that the Jetson can batch process these images.
 
 </div></b><!--EndFragment-->
