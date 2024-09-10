@@ -245,7 +245,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 1. The model shall provide terrestrial localization (in ECEF coordinates along with the #D pixel correspondences) with at most 1 km mean absolute error.
 > To be passed to the GNC team.
 
-2. The model shall pass 100 terrestrial features (with ECEF 3D pixel correspondence) to the GNC team for orbit determination.
+2. The model shall pass X terrestrial features (with ECEF 3D pixel correspondence) to the GNC team for orbit determination.
 
 3. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
 > Laplacian Variance: A common method to detect blur is by computing the variance of the Laplacian of the image. Low variance indicates a blurred image.
