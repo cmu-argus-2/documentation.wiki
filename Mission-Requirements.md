@@ -238,6 +238,8 @@ External surfaces that contact dispenser rails should be hard anodized.
 1. The spacecraft shall generate blur-free images when tumbling at rates below 3 deg/sec.
 > Will use a global shutter camera to achieve this. Will test with rotational blur (i.e. for nadir-pointing and sun-pointing).
 
+2. The weight of the camera shall not exceed TODO kg.
+
 ### Machine Learning Model for Feature Recognition
 1. The model shall provide terrestrial localization (in ECEF coordinates along with the #D pixel correspondences) with at most 1 km mean absolute error.
 > To be passed to the GNC team.
