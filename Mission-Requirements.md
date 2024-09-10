@@ -234,7 +234,9 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ## Vision
 
+### Terrestrial Localization
 1. The machine learning model will provide terrestrial localization (in ECEF coordinates along with the #D pixel correspondences) with at most 1 km mean absolute error.
+> To be passed to the GNC team.
 
 
 </div></b><!--EndFragment-->
