@@ -278,27 +278,72 @@ Communication requirements and Operation requirements are listed separately belo
 ## Vision
 
 ### Camera Hardware & Calibration
-1. The spacecraft shall generate blur-free images when tumbling at rates below 3 deg/sec.
-> Verification/test: Will test with rotational blur (i.e. for nadir-pointing and sun-pointing) using a global shutter camera (rather than a rolling shutter camera to minimize risk of blur) before deployment.
+1. The camera system shall be optimized for capturing images between 450-700 km altitude.
+> Verification/test: Simulate the space environment and lighting conditions expected between 450-700 km altitude. Capture images and assess their clarity, focus, and overall quality.
 
-2. The weight of the camera shall not exceed TODO kg.
-> Verification/test: Weighing scale.
+2. The camera system, in collaboration with the onboard ML model, shall support the GNC subteam in attitude determination with errors less than 15 degrees, and orbit determination with errors less than 50 kilometers.
+> Verification/test: Use a star tracker or another high-precision attitude determination system as a reference. Use simulated imagery with known landmarks and process these images with the onboard ML model to determine the spacecraft's attitude and orbit. Compare the attitude and orbit determined by the vision system to the reference to ensure errors are within 15 degrees and 50 kilometers.
+
+3. The camera shall capture RGB images (need to check the hardware).
+> Verification/test: Capture images using the camera system and verify that it can capture image in different wavelengths.
+
+4. The camera shall capture images with a minimum resolution of VGA (640x480), but higher resolution is preferred (Need to check the hardware).
+> Verification/test: Capture images using the camera system and verify that the resolution is at least VGA (640x480).
+
+5. The camera system shall have an onboard image compression capability to reduce the downlink bandwidth requirement.
+> Verification/test: Capture multiple images in quick succession without downlinking. Ensure the system stores them without loss or corruption by then downlinking and verifying their integrity.
+
+6. The camera system shall feature a buffer or storage system to temporarily hold captured images before they are downlinked. (Give flexibility in when to downlink, in case of interruptions or priorities in communication)
+> Verification/test: Capture multiple images in quick succession without downlinking. Ensure the system stores them without loss or corruption by then downlinking and verifying their integrity.
+
+7. The camera system shall be optimized for Earth observation, considering factors like focal length, sensor sensitivity, and field of view.
+> Verification/test: Simulate an Earth-like test environment, and assess the camera's focal length, sensor sensitivity, and field of view. Capture images and ensure they meet the desired quality and specifications, and compare image quality with existing Earth-image datasets at similar orbit conditions.
+
+8. At all times, there must be at least one camera pointing to the earth and one pointing to stars.
+> Verification/test: Distribute the cameras with enough FOV accordingly.
 
 ### Machine Learning Model for Feature Recognition
-1. The model shall provide terrestrial localization (in ECEF coordinates along with the #D pixel correspondences) with at most 1 km mean absolute error.
-> To be passed to the GNC team.
 
-2. The model shall pass XXX terrestrial features (with ECEF 3D pixel correspondence) to the GNC team for orbit determination.
+1. The machine learning model inference time shall not exceed the time of the GPU uptime, shall account for GPU launch overhead, and shall account for slack room in device degradation in the expected lifetime.
+> Verification/test: profile machine learning inference time on the corresponding GPU type.
 
-3. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
-> Laplacian Variance: A common method to detect blur is by computing the variance of the Laplacian of the image. Low variance indicates a blurred image.
+2. The size of the model shall fit within the given memory system.
+> Verification/test: profile size of the model
+
+3. The machine learning model shall output ECEF/pixel correspondences in a format processable by the GNC team.
+> Verification/test: Decide on a data format with GNC and maintain ongoing communication with them about the interface between Vision and GNC.
+
+4. The system shall have a confidence value for the output.
+> Verification/test: Testable and simulated during training and testing.
+
+5. The system shall output landmark classification result from input image
+> Verification/tests: pipe sample output to GNC team to verify the format of the output.
+
+6. The system shall have the functionality of preprocessing images and determine unusable images
+> Verification/test: Testable and simulated during training and testing.
+
+7. The model shall pass XXX terrestrial features (with ECEF 3D pixel correspondence) to the GNC team for orbit determination.
+> Verification/test: Testable and simulated during training and testing. Depends on the method for extracting terrestrial features.
+
+8. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
+> Verification/test: Laplacian Variance: A common method to detect blur is by computing the variance of the Laplacian of the image. Low variance indicates a blurred image.
 
 ### Power & Storage
 1. The camera unit shall require at most TODO TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
 > These are stored in batches so that the Jetson can batch process these images.
 
 ### Downlink
-1. The spacecraft shall downlink at least 10 VGA (640x480) images of _various_ regions on Earth in which the Earth occupies at least 75% of the image.
-> This is to ensure that the images are interesting and don't mostly contain empty space.
+1. The system shall be able to identify and downlink earth-facing images (of _various_ locations on Earth) to feed to the landmark inference model (i.e., images in which the Earth occupies at least 75% of the image).
+> Verification/test: software test with arbitrary sets of images to test the selection algorithm.
+
+2. The system shall process raw input images with adjustments on exposure, brightness, sharpness etc....(when required)
+> Verification/test: Simulate various different possible condition for input images. Feed into the system and test the performance of the ML model with and without filters, and test the performance of the ML model.
+
+3. The system shall transmit raw input image onto the GPU
+> Verification/test: deploy the ML model on device, verify that 1) the model has access to the image on GPU, 2) the communication/launch overhead time on GPU.
+
+4. The system shall control input image rate into the ML model inference, e.g.: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
+> Possible verification/test: test with different range of input rate and measure the model performance to find the best rate. The challenge is to have input images that emulate that scenario.
+
 
 </div></b><!--EndFragment-->
