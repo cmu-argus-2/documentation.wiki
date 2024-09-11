@@ -171,6 +171,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 Communication requirements and Operation requirements are listed separately below.
 
 ### 2.?.1 Communication
+***
 
 #### 2.?.1.1 Driven by Standards and Regulations:
 
@@ -216,6 +217,7 @@ Communication requirements and Operation requirements are listed separately belo
 >Test/verification: Perform an end-to-end data transmission test by sending known data packets (e.g., test patterns or telemetry data) from the spacecraft’s communication system to the ground station. Introduce artificial noise or signal degradation to simulate realistic space conditions (e.g., low SNR).
 
 ### 2.?.2 Operations
+***
 
 #### 2.?.2.1 Basestation Related Requirements:
 
