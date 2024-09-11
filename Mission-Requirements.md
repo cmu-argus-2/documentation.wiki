@@ -176,27 +176,27 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 **Compliance with Regulations**
 
-* 1. Operators must obtain proper licenses for radio frequencies and ensure Argus-2 complies with the respective country's radio license agreements and restrictions.
-* 2. The transceiver will operate within the UHF amateur radio frequency bands.
-* 3. Deployable structures (such as antennas) must not release earlier than 30 minutes after ejection and must have at least three independent methods to prevent inadvertent release.
-* 4. Transmission is prohibited for 45 minutes after on-orbit deployment.
+1. Operators must obtain proper licenses for radio frequencies and ensure Argus-2 complies with the respective country's radio license agreements and restrictions.
+2. The transceiver will operate within the UHF amateur radio frequency bands.
+3. Deployable structures (such as antennas) must not release earlier than 30 minutes after ejection and must have at least three independent methods to prevent inadvertent release.
+4. Transmission is prohibited for 45 minutes after on-orbit deployment.
 
 **Two-Way Communication**
 
-* 1. The system must support two-way communication for telemetry, sensor readings, GPS data, and image transmission.
-* 2. Redundancy is required to ensure basic communication if the primary system fails.
-* 3. The ground station should receive signals with a gain of at least 5 dBi and maintain a link margin of 10 dB.
-* 4. Data transmission rates must meet a minimum of 1 kb/s for low-rate transmission and 10 kb/s for high-rate transmission.
+1. The system must support two-way communication for telemetry, sensor readings, GPS data, and image transmission.
+2. Redundancy is required to ensure basic communication if the primary system fails.
+3. The ground station should receive signals with a gain of at least 5 dBi and maintain a link margin of 10 dB.
+4. Data transmission rates must meet a minimum of 1 kb/s for low-rate transmission and 10 kb/s for high-rate transmission.
 
 **Data Integrity**
 
-* 1. A coding scheme must be implemented to ensure data integrity during transmission.
+1. A coding scheme must be implemented to ensure data integrity during transmission.
 
 **Ground Station Operations Requirements**
 
-* 1. A data handling protocol must be developed to store and display downlinked data on the mission control dashboard.
-* 2. A mission control dashboard will be created to display telemetry data and spacecraft health.
-* 3. An operations manual detailing command uplink, telemetry downlink, and contingency handling procedures will be created.
+1. A data handling protocol must be developed to store and display downlinked data on the mission control dashboard.
+2. A mission control dashboard will be created to display telemetry data and spacecraft health.
+3. An operations manual detailing command uplink, telemetry downlink, and contingency handling procedures will be created.
 
 Specific Communication requirements and Operation requirements are listed separately below.
 
