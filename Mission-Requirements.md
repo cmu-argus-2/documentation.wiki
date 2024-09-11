@@ -358,7 +358,7 @@ Specific Communication requirements and Operation requirements are listed separa
 1. The camera unit shall require at most TODO TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
 > These are stored in batches so that the Jetson can batch process these images.
 
-### Downlink
+### Downlink & Hardware Interactions
 1. The system shall be able to identify and downlink earth-facing images (of _various_ locations on Earth) to feed to the landmark inference model (i.e., images in which the Earth occupies at least 75% of the image).
 > Verification/test: software test with arbitrary sets of images to test the selection algorithm.
 
