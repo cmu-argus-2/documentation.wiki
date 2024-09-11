@@ -170,6 +170,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ## 2.? Comms/Ops
 ***
+
 ### 2.?.0 Requirements Summary
 
 **Compliance with Regulations**
