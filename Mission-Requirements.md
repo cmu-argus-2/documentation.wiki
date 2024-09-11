@@ -354,11 +354,7 @@ Specific Communication requirements and Operation requirements are listed separa
 8. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
 > Verification/test: Laplacian Variance: A common method to detect blur is by computing the variance of the Laplacian of the image. Low variance indicates a blurred image.
 
-### Power & Storage
-1. The camera unit shall require at most TODO TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
-> These are stored in batches so that the Jetson can batch process these images.
-
-### Downlink & Hardware Interactions
+### Downlink, Power, & Storage
 1. The system shall be able to identify and downlink earth-facing images (of _various_ locations on Earth) to feed to the landmark inference model (i.e., images in which the Earth occupies at least 75% of the image).
 > Verification/test: software test with arbitrary sets of images to test the selection algorithm.
 
@@ -370,6 +366,9 @@ Specific Communication requirements and Operation requirements are listed separa
 
 4. The system shall control input image rate into the ML model inference, e.g.: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
 > Possible verification/test: test with different range of input rate and measure the model performance to find the best rate. The challenge is to have input images that emulate that scenario.
+
+5. The camera unit shall require at most TODO TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
+> These are stored in batches so that the Jetson can batch process these images.
 
 
 </div></b><!--EndFragment-->
