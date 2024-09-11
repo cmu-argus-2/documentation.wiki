@@ -205,6 +205,15 @@ External surfaces that contact dispenser rails should be hard anodized.
 1. The spacecraft's operational lifetime must be at least 3 years, and no more than 25 years.
 > Test/verification: to be validated through simulation.
 
+2. The GNC subsystem shall not exceed 200 g, as per the mass budget.
+> From CAD calculations and validated by weighing after sourcing components
+
+3. The spacecraft GNC subsystem shall have a peak power consumption below X mWatts, as per the power budget.
+> Validated through simulation and validated by HIL testing
+
+4. The payload GNC subsystem shall have a peak power consumption below X mWatts, as per the power budget.
+> Validated through simulation and validated by HIL testing
+
 ### Attitude Dynamics
 1. The spacecraft shall determine its current angular velocity to within xxx deg/sec.
 > Test/verification: to be validated through simulation.
