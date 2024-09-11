@@ -167,6 +167,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 > Individually test each avionics component (e.g., GPS, magnetometer, gyroscopes) by feeding in known inputs or simulated conditions and comparing the output to expected results.
 
 ## 2.? Comms/Ops
+***
 
 Communication requirements and Operation requirements are listed separately below.
 
