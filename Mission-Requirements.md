@@ -345,13 +345,10 @@ Specific Communication requirements and Operation requirements are listed separa
 5. The system shall output landmark classification result from input image
 > Verification/tests: pipe sample output to GNC team to verify the format of the output.
 
-6. The system shall have the functionality of preprocessing images and determine unusable images
-> Verification/test: Testable and simulated during training and testing.
-
-7. The model shall pass XXX terrestrial features (with ECEF 3D pixel correspondence) to the GNC team for orbit determination.
+6. The model shall pass XXX terrestrial features (with ECEF 3D pixel correspondence) to the GNC team for orbit determination.
 > Verification/test: Testable and simulated during training and testing. Depends on the method for extracting terrestrial features.
 
-8. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
+7. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
 > Verification/test: Laplacian Variance: A common method to detect blur is by computing the variance of the Laplacian of the image. Low variance indicates a blurred image.
 
 ### Downlink, Power, & Storage
