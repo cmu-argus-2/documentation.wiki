@@ -208,27 +208,27 @@ External surfaces that contact dispenser rails should be hard anodized.
 2. The GNC subsystem shall not exceed 200 g, as per the mass budget.
 > From CAD calculations and validated by weighing after sourcing components
 
-3. The spacecraft GNC subsystem shall have a peak power consumption below X mWatts, as per the power budget.
+3. The spacecraft GNC subsystem shall have a peak power consumption below 2.5 Watts, as per the power budget.
 > Validated through simulation and validated by HIL testing
 
-4. The payload GNC subsystem shall have a peak power consumption below X mWatts, as per the power budget.
+4. The payload GNC subsystem shall have a peak power consumption below 2.5 Watts, as per the power budget.
 > Validated through simulation and validated by HIL testing
 
 ### Attitude Dynamics
-1. The spacecraft shall determine its current angular velocity to within xxx deg/sec.
-> Test/verification: to be validated through simulation.
+1. The spacecraft shall determine its current angular velocity accuracy to within 0.1 to 1 deg/sec.
+> Validated through simulation with Kalman filter algorithms which estimate the states of spacecraft.
 
 2. The spacecraft shall reduce its angular velocity to less than 3 deg/sec in at most 48 hours.
-> Test/verification: to be validated through simulation.
+> Validated through simulation with different control algorithms, like PID or MPC, to control the states of spacecraft.
 
 3. Attitude controller shall meet stability criteria of 6 dB gain and 30 deg phase margin.
 > Test/verification: to be validated through simulation.
 
 4. The spacecraft shall be able enter a "coarse" estimation mode with an attitude estimation error of less than 5 degrees.
-> Test/verification: to be validated through simulation.
+> Validated through simulation with Kalman filter algorithms using IMU sensor.
 
 5. The spacecraft shall be able to enter a "fine" estimation mode with an attitude estimation error of less than 1 degree.
-> Test/verification: to be validated through simulation.
+> Validated through simulation with Kalman filter algorithms using IMU sensor and star tracker.
 
 6. The spacecraft shall be able to estimate the Earth's magnetic field to within xx Teslas.
 > Test/verification: to be validated through simulation.
