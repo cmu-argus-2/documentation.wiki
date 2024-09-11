@@ -166,38 +166,67 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > Individually test each avionics component (e.g., GPS, magnetometer, gyroscopes) by feeding in known inputs or simulated conditions and comparing the output to expected results.
 
-## Comms/Ops
+## 2.? Comms/Ops
 
-### Communication
-1. Operators shall obtain and provide documentation of proper licenses for use of radio frequencies per CDS 2.4.1.
-> Test/verification: confirm operators have the proper licenses
+Communication requirements and Operation requirements are listed separately below.
 
-2. Ground station costs less than $XX.
-> Test/verification: N/A
+### 2.?.1 Communication
 
-3. Ground station is adjustable & precise. 
-> Test/verification: repeatability tests (?)
+#### 2.?.1.1 Driven by Standards and Regulations:
 
-4. Ground station can transmit XX amount of data to satellite. 
->Test/verification: test on the ground that ground station can transmit XX data to satellite 
+2.?.1.1.1. Operators shall obtain and provide documentation of proper licenses for the use of radio frequencies per CDS 2.4.1.
+>Test/verification: Confirm operators have the required licenses.
 
-5. Ground station can receive at least 10 images in VGA resolution from satellite. 
->Test/verification: test on the ground that ground station can receive at least 10 images in VGA resolution 
+2.?.1.1.2. Per CDS 2.4.2 Argus-2 shall comply with their country’s radio license agreements and restrictions.
+>Test/verification: Confirm documentation of the radio license agreements and restrictions.
 
-6. LoRa radio transceiver capable of operating within the 915MHz frequency bands for CubeSats (UHF/VHF).
-> Test/verification: Build a ground station using Raspberry Pi and confirm LoRa transceiver can send and receive data effectively. 
+2.?.1.1.3. The radio transceiver shall operate on the specified bandwidth of the amateur radio frequency bands for CubeSats - UHF, and at the specific frequency that is to be assigned [update this once a frequency is known].
+>Test/verification: Ensure that the transmitted signal is within the allocated UHF band and at the specified frequency. Confirm the signal complies with regulatory requirements for power and bandwidth. Verify that the transceiver operates consistently and stably within this frequency range under nominal and varying conditions.
 
-7. The communications subsystem shall achieve a minimum link margin of 3 dB between the cubesat and the ground station, accounting for free-space path loss, atmospheric losses, antenna gain, and power availability.
-> Test/verification: Confirm with calculated link budget
+2.?.1.1.4. All deployables such as booms, antennas, and solar panels shall not deploy before a minimum of 30 minutes after Argus-2's deployment switch(es) are activated during dispenser ejection per CDS 2.4.4.
+>Test/verification: Confirm with the avionics and mechanical team that there are protocols/mechanisms to prevent the release of the antenna prior to 30 min after ejection. 
 
-8. Come up with a robust protocol for communication between satellite and ground station to send and receive messages effectively.
-> Test/verification: Sends packets back and forth with acknowledgement. 
+2.?.1.1.5. Argus-2 shall have at least three independent inhibitors to prohibit the inadvertent release of any deployable structures such as antennas or solar panels per CDS 2.3.8.
+>Test/verification: Confirm with the mechanical team that there are 3 independent methods to prevent the release of antennas. 
 
-### Operations
-1. Designing and creating a ground station interface 
-- Include data visualization dashboard, Orbital trajectory displays, spacecraft attitude visualization with frames
-- Real-time updates
-> Test/verification: confirm that satellite communicates with the dashboard, ensure dashboard/interface is intuitive 
+2.?.1.1.6. Per CDS 2.4.5 Argus-2 shall not generate or transmit a signal earlier than 45 minutes after on-orbit deployment.
+>Test/verification: Conduct mock deployments before launch and verify with data received from the spacecraft. 
+
+#### 2.?.1.2 Driven by Level 1 Requirements:
+
+2.?.1.2.1. The communication system shall support two-way communication, enabling both command uplinks and telemetry, sensor readings, GPS data, and image downlinks.
+>Test/verification: Conduct a full communication system test by uplinking commands and downlinking telemetry and image data. Ensure that command execution confirmation is received after each command.
+
+2.?.1.2.2. The communications subsystem shall include a redundancy mechanism to ensure basic communication in case of primary system failure.
+>Test/verification: Simulate a primary communication system failure by disabling the main communication system during a ground station contact. Test by attempting to establish communication with the CubeSat and transmit basic telemetry and emergency commands.
+
+2.?.1.2.3. The ground station shall be capable of receiving signals from Argus-2 with a minimum gain of 5dBi (?)
+>Test/verification: Conduct a ground station reception test using a signal generator to emulate the CubeSat transmission. Set the signal power and distance to simulate the actual communication link budget, considering the satellite's altitude and operational distance.
+
+2.?.1.2.4. The communications subsystem shall achieve a minimum link margin of 10 dB between Argus-2 and the ground station, accounting for free-space path loss, atmospheric losses, antenna gain, and power availability. 
+>Test/verification: Conduct a link budget analysis and achieve a link margin of 10 dB or more.
+
+2.?.1.2.5. Argus-2 shall be capable of transmitting and receiving data at a rate of min 1 kb/s for low data transmission rates and min 10 kb/s for high data transmission rates. 
+>Test/verification: Attempt to transmit/receive data at a rate of 1 kb/s and 10 kb/s for the duration of one ground pass. 
+
+2.?.1.2.6. Ground station can receive at least 10 images in VGA resolution from the satellite. 
+>Test/verification: test on the ground that the ground station can receive at least 10 images in VGA resolution 
+
+2.?.1.2.7. The communications system shall implement a coding scheme (protocol) to ensure data integrity during transmission.
+>Test/verification: Perform an end-to-end data transmission test by sending known data packets (e.g., test patterns or telemetry data) from the spacecraft’s communication system to the ground station. Introduce artificial noise or signal degradation to simulate realistic space conditions (e.g., low SNR).
+
+### 2.?.2 Operations
+
+#### 2.?.2.1 Basestation Related Requirements:
+
+2.?.2.1.1. The communications team shall develop a data handling protocol that will store downlinked data and be able to display that data on the mission control dashboard. 
+>Test/verification: Confirm data handling and displaying works using mock data.
+
+2.?.2.1.2. The communications subsystem shall implement a mission control dashboard to display telemetry data and Argus-2 health. 
+>Test/verification: The mission control dashboard correctly displays the received GPS data, altitude, etc. 
+
+2.?.2.1.3. The team shall develop an operations manual detailing the steps for uplinking commands, downlinking telemetry, and handling contingencies.
+>Test/verification: Ensure all operational steps (including handling contingencies) are followed as documented. The test should demonstrate that the team can uplink commands and downlink telemetry successfully and respond appropriately to simulated anomalies (e.g., communication blackouts, or command failures).
 
 ## GNC
 
