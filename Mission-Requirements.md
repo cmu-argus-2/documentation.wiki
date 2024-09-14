@@ -15,7 +15,7 @@
 
 ### Structure
 
-1. The CubeSat shall follow all dimensional requirements pertaining to either a 1U or 1.5U craft, depending on final team selection. (E.g., a 1.5U CubeSat must fit within a 10 cm x 10 cm x 17 cm prism and shall weigh a maximum of 3 kg (subject to change based on the dispenser).
+1. The CubeSat shall follow all dimensional requirements pertaining to either a 1U craft, depending on final team selection. (E.g., a 1.5U CubeSat must fit within a 10 cm x 10 cm x 10 cm prism and shall weigh a maximum of 2 kg (subject to change based on the dispenser).
 
 > Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Measure using calipers
 
