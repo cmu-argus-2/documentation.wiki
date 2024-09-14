@@ -15,11 +15,11 @@
 
 ### Structure
 
-1. The CubeSat shall follow all dimensional requirements pertaining to a 1U craft (A 1U craft shall fit within a 10 cm x 10 cm x 10 cm prism and shall weigh a maximum of 2 kg, subject to change based on the dispenser).
+1. The CubeSat shall follow all dimensional requirements pertaining to a 1U craft (A 1U craft shall fit within a 10 cm x 10 cm x 10 cm prism and shall weigh a maximum of 2 kg, subject to change based on the dispenser). [Level 1 Requirements 1, 2]
 
 > Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Measure using calipers
 
-2. No components on the sides of the CubeSat shall protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser).
+2. No components on the sides of the CubeSat shall protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser). [Level 1 Requirement 2]
 
 > Any protrusions will be dimensioned carefully in CAD and compliance will be verified on the final build using calipers (see CIFP)
 
