@@ -122,12 +122,6 @@ External surfaces that contact dispenser rails should be hard anodized.
 9. The CubeSat shall have necessary over-current protection devices.
 > Manually trip the circuit to ensure the protection device is correctly protecting the circuit. This can be done with a current injection test.
 
-10. The CubeSat shall monitor power consumption within an acceptable tolerance.
-> Verify power consumption data from telemetry with data from multimeters and ensure it is within the acceptable range of tolerance. 
-
-11. The CubeSat shall regulate power consumption within an acceptable tolerance.
-> Verify the power consumption is regulated during ground testing by putting the CubeSat in different operation modes. Stress test the CubeSat to go beyond nominal power consumption to verify watchdog correctly resets the CubeSat.
-
 ### Software
 
 1. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms, with error detection and correction up to two bits.
