@@ -146,7 +146,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > Test will be conducted through a thermal vacuum chamber over multiple cycles. During the test, all critical systems will be monitored for performance, ensuring proper functionality without degradation. After the test, the CubeSat will be inspected for any physical damage due to thermal stress.
 
-3. The CubeSat shall implement a hardware watchdog. [Level 1 Requirement 7]
+3. The CubeSat shall implement a hardware watchdog that monitors activity every 10 seconds. [Level 1 Requirement 7]
 
 > Write a test routine that deliberately causes the CubeSat’s main processor to stop responding for a duration longer than the watchdog timeout (e.g., 10 seconds). Verify that the watchdog successfully triggers a system reset within the defined timeout period. Watchdog Fault Injection: Simulate multiple system faults like software hangs or infinite loops in different subsystems (e.g., communication, power control) and confirm that the watchdog activates correctly, resetting the system to restore normal operation.
 
