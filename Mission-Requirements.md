@@ -147,7 +147,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ### Hardware
 
-1. The CubeSat shall withstand random vibration levels of up to 14.1 grms for a duration of at least 120 seconds in each axis (GEVS, GSFC-STD-7000A).
+1. The CubeSat shall withstand random vibration levels of up to 14.1 grms for a duration of at least 120 seconds in each axis (GEVS, GSFC-STD-7000A). (Level 1 bullet point 3)
 
 > Test will be conducted through an outside vendor. After the test, the CubeSat will be inspected for structural integrity, with all components checked for loosening, damage, or displacement.
 
@@ -155,7 +155,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > Integrate redundant components for critical functions such as power, communication, and control using PyCubed. PyCubed's watchdog timers and MRAM can be used to ensure that backup systems remain operational even if primary systems fail. The backup hardware can be programmed using CircuitPython, allowing autonomous switchover upon detecting primary system failures. This can be tested by simulating failures and ensuring the backup hardware takes over seamlessly while maintaining core CubeSat functions, such as communication and attitude control.
 
-3. The CubeSat shall be able to withstand and operate within a temperature range of -150°C to 125°C (GEVS, GSFC-STD-7000A). 
+3. The CubeSat shall be able to withstand and operate within a temperature range of -150°C to 125°C (GEVS, GSFC-STD-7000A). (Level 1 bullet point 3)
 
 > Test will be conducted through a thermal vacuum chamber over multiple cycles. During the test, all critical systems will be monitored for performance, ensuring proper functionality without degradation. After the test, the CubeSat will be inspected for any physical damage due to thermal stress.
 
