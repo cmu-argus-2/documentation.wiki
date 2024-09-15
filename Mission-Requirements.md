@@ -116,10 +116,10 @@ External surfaces that contact dispenser rails should be hard anodized.
 > Send out enable/disable commands from the ground station and observe whether the system can receive the command and shut down the power of the designated components/functions within 10±2 second.
 
 
-8. The CubeSat shall monitor the power consumption of each individual power consuming element with an error range at most ±5% and shall log and store the power data every 30 seconds [Level 1 Requirement 4].
+8. The CubeSat shall monitor the power consumption of each individual power consuming element with an error range at most ±5% and shall log and store the power data every 30 seconds. [Level 1 Requirement 4]
 > Measure the voltage of the power consumption of each individual activating electrical components and compare it to the data logged by the system and calculate whether the error is within ±5%.
 
-9. The CubeSat shall have necessary over-current protection devices [Level 1 Requirement 1].
+9. The CubeSat shall have necessary over-current protection devices. [Level 1 Requirement 1]
 > Manually trip the circuit to ensure the protection device is correctly protecting the circuit. This can be done with a current injection test.
 
 ### Software
