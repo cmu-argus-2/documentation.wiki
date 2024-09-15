@@ -95,11 +95,11 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > Simulate the various power outputs of the solar panel with electronic power supplies and ensure that the BMS only enables charging the cell if the cell falls within the prescribed conditions in the requirement.
 
-3. The CubeSat shall maintain the battery voltage during discharge between 3.0V and 4.1V.
+3. The CubeSat shall maintain the battery voltage during discharge between 3.0V and 4.1V. [Level 1 Requirement 4]
 
 > The battery voltage during operation will be continuously measured and compared to the recommended voltage range. The test passes if the voltage stays between 3.0V and 4.1V the entire time.
 
-4. The CubeSat shall maintain the battery temperature during discharge between -30C to 50C.
+4. The CubeSat shall maintain the battery temperature during discharge between -30C to 50C. [Level 1 Requirement 4]
 
 > The battery temperature during operation will be continuously measured and compared to the recommended temperature range. The test passes if the temperature stays between -30C and 50C the entire time.
 
