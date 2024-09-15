@@ -103,13 +103,13 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > The battery temperature will be continuously measured and compared to the recommended temperature range.
 
-5. The CubeSat shall have the minimum sized battery to power all operational modes.
+5. The CubeSat shall be equipped with the smallest size battery with sufficient capacity to power all operational modes during a 2700-second dark orbit period.
 
-> Calculate the power consumption of the CubeSat based on the operational profiles of all components. Determine power consumption for the best-case, average-case, and worst-case scenarios. The battery will be subjected to tests under all three scenarios to ensure that the minimum-sized battery can supply sufficient power and maintain the CubeSat's functionality.
+> Calculate the power consumption of the CubeSat based on the operational modes and determine power consumption for the best-case, average-case, and worst-case scenarios. Testing should ensure that under all three scenarios, the battery cells can supply sufficient power and maintain the CubeSat's functionality.
 
-6. The CubeSat shall generate all necessary voltage rails for powering features.
+6. The CubeSat shall generate all necessary voltage rails, including 1.8V, 3.3V, and 5V, for powering features with ±5% tolerance range.
 
-> Measure the output of all generated voltage rails, such as 3.3V, 5V, and 12V, to verify that each voltage is within the specified tolerance range. Testing should ensure that these voltages remain stable under various load conditions during operation.
+> Measure the output of all generated voltage rails to verify that each voltage is within ±5% tolerance range. Testing should ensure that these voltages remain stable under various load conditions during operation.
 
 7. The CubeSat shall enable or disable individual power consuming elements of the CubeSat within 1±0.5 second after the automated program in the microcontroller sends out commands and within 10±2 seconds after the ground station sends out commands.
 > Send out enable/disable commands from the microcontroller and observe whether the system can receive the command and shut down the power of the designated components/functions within 1±0.5 second;
