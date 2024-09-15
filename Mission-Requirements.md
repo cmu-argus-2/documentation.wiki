@@ -124,8 +124,8 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ### Software
 
-1. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms, with error detection and correction up to two bits.
-> Verification/Test: Peer reviews, unit testing, full system tests. 
+1. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms, with error detection and correction up to two bits. [Level 1 Requirement 7]
+> Simulate bit errors in software, and ensure that downstream software detects and redos the associated calculation to ensure that bit errors are not propagated.
 
 2. The CubeSat shall implement a software watchdog, which ensures Cubesat functionality every 20 seconds. 
 > Trigger failure condition manually (i.e. no response for X cycles), and ensure that software catches the failure condition. 
