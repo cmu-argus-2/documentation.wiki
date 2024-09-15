@@ -130,14 +130,11 @@ External surfaces that contact dispenser rails should be hard anodized.
 2. The CubeSat shall implement a software watchdog, which ensures Cubesat functionality every 20 seconds. 
 > Trigger failure condition manually (i.e. no response for X cycles), and ensure that software catches the failure condition. 
 
-3. The CubeSat shall control the camera systems, with any time dependent shots taken within 1 second of their designated time. 
-> Verify with Vision what functionality is needed. 
-> Provide power to camera. 
-> Interface with/write drivers.
+3. The CubeSat shall control the camera systems, with any time dependent shots taken within 1 second of their designated time. [Level 1 Requirement 7]
+> Have the microcontroller send out a request for a picture, and ensure that the picture has an RTC timestamp within 1 second of the designated time.
 
-4. The CubeSat shall be able to interface with all required avionics, being able to command time-dependent systems within 1 second of their designated time. 
-> Integration testing with all systems. 
-> Endurance Test
+4. The CubeSat shall be able to interface with all required avionics, being able to command time-dependent systems within 1 second of their designated time. [Level 1 Requirement 7]
+> Write unit tests that command external systems. Utilize the same control system to monitor the response of the system and ensure that it's within 1 second.
 
 ### Hardware
 
