@@ -130,18 +130,18 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ### Software
 
-1. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms.
+1. The CubeSat shall have fault-tolerance software with autonomous error detection and recovery mechanisms, with error detection and correction up to two bits.
 > Verification/Test: Peer reviews, unit testing, full system tests. 
 
-2. The CubeSat shall implement a software watchdog. 
+2. The CubeSat shall implement a software watchdog, which ensures Cubesat functionality every 20 seconds. 
 > Trigger failure condition manually (i.e. no response for X cycles), and ensure that software catches the failure condition. 
 
-3. The CubeSat shall control the camera systems. 
+3. The CubeSat shall control the camera systems, with any time dependent shots taken within 1 second of their designated time. 
 > Verify with Vision what functionality is needed. 
 > Provide power to camera. 
 > Interface with/write drivers.
 
-4. The CubeSat shall be able to interface with all required avionics. 
+4. The CubeSat shall be able to interface with all required avionics, being able to command time-dependent systems within 1 second of their designated time. 
 > Integration testing with all systems. 
 > Endurance Test
 
