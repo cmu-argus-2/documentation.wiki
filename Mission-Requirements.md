@@ -111,12 +111,13 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > Measure the output of all generated voltage rails, such as 3.3V, 5V, and 12V, to verify that each voltage is within the specified tolerance range. Testing should ensure that these voltages remain stable under various load conditions during operation.
 
-7. The CubeSat shall enable and disable individual power consuming elements of the CubeSat.
-> Test on ground if mannual uplink command to microcontroller can shutdown and reactivate desired power consuming elements.
-> Test if certain data captured by sensors in the system can shutdown and reactivate desired power consuming elements.
+7. The CubeSat shall enable or disable individual power consuming elements of the CubeSat within 1±0.5 second after the automated program in the microcontroller sends out commands and within 10±2 seconds after the ground station sends out commands.
+> Send out enable/disable commands from the microcontroller and observe whether the system can receive the command and shut down the power of the designated components/functions within 1±0.5 second;
+> Send out enable/disable commands from the ground station and observe whether the system can receive the command and shut down the power of the designated components/functions within 10±2 second.
 
-8. The CubeSat shall monitor the power consumption of each individual power consuming element.
-> Mannually measure the voltage and current for each individual component with multimeter to see if they match up with the data read by microcontroller.
+
+8. The CubeSat shall monitor the power consumption of each individual power consuming element with an error range at most ±5% and shall log and store the power data every 30 seconds.
+> Measure the voltage of the power consumption of each individual activating electrical components and compare it to the data logged by the system and calculate whether the error is within ±5%.
 
 9. The CubeSat shall have necessary over-current protection devices.
 > Manually trip the circuit to ensure the protection device is correctly protecting the circuit. This can be done with a current injection test.
