@@ -146,17 +146,17 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ### Hardware
 
-1. All components within the CubeSat shall remain securely fixed in place during launch, ejection, and operation.
+1. The CubeSat shall withstand random vibration levels of up to 14.1 grms for a duration of at least 120 seconds in each axis (GEVS, GSFC-STD-7000A).
 
-> The CubeSat will be mounted on a vibration table and random vibration will be applied across three axes (X, Y, Z) at the specified levels and frequencies for a duration mimicking the launch environment. After testing, the CubeSat is visually inspected, and fasteners and mounting points are checked for signs of loosening, displacement, or damage.
+> Test will be conducted through an outside vendor. After the test, the CubeSat will be inspected for structural integrity, with all components checked for loosening, damage, or displacement.
 
 2. The CubeSat shall have backup hardware that can work individually away from the main hardware.
 
 > Integrate redundant components for critical functions such as power, communication, and control using PyCubed. PyCubed's watchdog timers and MRAM can be used to ensure that backup systems remain operational even if primary systems fail. The backup hardware can be programmed using CircuitPython, allowing autonomous switchover upon detecting primary system failures. This can be tested by simulating failures and ensuring the backup hardware takes over seamlessly while maintaining core CubeSat functions, such as communication and attitude control.
 
-3. The CubeSat shall be able to operate within all specified temperature ranges.
+3. The CubeSat shall be able to withstand and operate within a temperature range of -150°C to 125°C (GEVS, GSFC-STD-7000A). 
 
-> The CubeSat will be placed in a thermal vacuum chamber, whose temperature is cycled through the specified operational temperature extremes, both high and low. The CubeSat is powered on, and key systems are operated during the temperature cycling to ensure functionality. After completing the temperature cycles, data is collected to confirm that all subsystems remained operational and no components malfunctioned due to the temperature stress.
+> Test will be conducted through a thermal vacuum chamber over multiple cycles. During the test, all critical systems will be monitored for performance, ensuring proper functionality without degradation. After the test, the CubeSat will be inspected for any physical damage due to thermal stress.
 
 4. The CubeSat shall implement a hardware watchdog.
 
