@@ -163,10 +163,6 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > Write a test routine that deliberately causes the CubeSat’s main processor to stop responding for a duration longer than the watchdog timeout (e.g., 10 seconds). Verify that the watchdog successfully triggers a system reset within the defined timeout period. Watchdog Fault Injection: Simulate multiple system faults like software hangs or infinite loops in different subsystems (e.g., communication, power control) and confirm that the watchdog activates correctly, resetting the system to restore normal operation.
 
-5. The CubeSat shall implement all required avionics 
-
-> Individually test each avionics component (e.g., GPS, magnetometer, gyroscopes) by feeding in known inputs or simulated conditions and comparing the output to expected results.
-
 ***
 
 ## 2.? Comms/Ops
