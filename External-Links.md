@@ -9,3 +9,5 @@
 [General Environmental Verification Standard (GEVS)](https://standards.nasa.gov/sites/default/files/standards/GSFC/B/0/gsfc-std-7000b_signature_cycle_04_28_2021_fixed_links.pdf)
 
 [NOAA Camera Licensing](https://www.space.commerce.gov/regulations/commercial-remote-sensing-regulatory-affairs/licensing/)
+
+[Falcon User Guide](https://www.spacex.com/media/falcon-users-guide-2021-09.pdf)
