@@ -87,11 +87,11 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ### Power
 
-1. The CubeSat shall source at least 25% more energy per orbit than consumed.
+1. The CubeSat shall source at least 25% more energy per orbit than consumed. - L1.7
 
 > Test the solar panels in a simulated space environment and measure the amount of energy generated over the course of an orbit. Then measure amount of energy expended during that simulated orbit and ensure that the energy sourced is at least 25% greater than the energy consumed.
 
-2. The CubeSat shall contain solar panels that can safely charge the CubeSat’s battery: maintain a temperature range of 10C to 50C, voltage range of 3.0V to 4.1V, charge current of at most 1A.
+2. The CubeSat shall contain solar panels that can safely charge the CubeSat’s battery: maintain a temperature range of 10C to 50C, voltage range of 3.0V to 4.1V, charge current of at most 1A. - L1.1
 
 > Simulate the various power outputs of the solar panel with electronic power supplies and ensure that the BMS only enables charging the cell if the cell falls within the prescribed conditions in the requirement.
 
