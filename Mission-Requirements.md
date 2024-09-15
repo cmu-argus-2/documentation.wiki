@@ -103,11 +103,11 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > The battery temperature during operation will be continuously measured and compared to the recommended temperature range. The test passes if the temperature stays between -30C and 50C the entire time.
 
-5. The CubeSat shall be equipped with the smallest size battery with sufficient capacity to power all operational modes during a 2700-second dark orbit period.
+5. The CubeSat shall be equipped with the smallest size battery with sufficient capacity to power all operational modes during a 2700-second dark orbit period. [Level 1 Requirement 4]
 
 > Calculate the power consumption of the CubeSat based on the operational modes and determine power consumption for the best-case, average-case, and worst-case scenarios. Testing should ensure that under all three scenarios, the battery cells can supply sufficient power and maintain the CubeSat's functionality.
 
-6. The CubeSat shall generate all necessary voltage rails, including 1.8V, 3.3V, and 5V, for powering features with ±5% tolerance range.
+6. The CubeSat shall generate all necessary voltage rails, including 1.8V, 3.3V, and 5V, for powering features with ±5% tolerance range. [Level 1 Requirement 4]
 
 > Measure the output of all generated voltage rails to verify that each voltage is within ±5% tolerance range. Testing should ensure that these voltages remain stable under various load conditions during operation.
 
