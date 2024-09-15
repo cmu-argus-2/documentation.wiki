@@ -87,19 +87,19 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ### Power
 
-1. The CubeSat shall source at least 25% more energy per orbit than consumed. - L1.7
+1. The CubeSat shall source at least 25% more energy per orbit than consumed. [Level 1 Requirement 4/7]
 
 > Test the solar panels in a simulated space environment and measure the amount of energy generated over the course of an orbit. Then measure amount of energy expended during that simulated orbit and ensure that the energy sourced is at least 25% greater than the energy consumed.
 
-2. The CubeSat shall contain solar panels that can safely charge the CubeSat’s battery: maintain a temperature range of 10C to 50C, voltage range of 3.0V to 4.1V, charge current of at most 1A. - L1.1
+2. The CubeSat shall contain solar panels that can safely charge the CubeSat’s battery: maintain a temperature range of 10C to 50C, voltage range of 3.0V to 4.1V, charge current of at most 1A. - [Level 1 Requirement 1/4]
 
 > Simulate the various power outputs of the solar panel with electronic power supplies and ensure that the BMS only enables charging the cell if the cell falls within the prescribed conditions in the requirement.
 
-3. The CubeSat shall maintain the battery voltage during discharge between 3.0V and 4.1V. [Level 1 Requirement 4]
+3. The CubeSat shall maintain the battery voltage during discharge between 3.0V and 4.1V. [Level 1 Requirement 1/4]
 
 > The battery voltage during operation will be continuously measured and compared to the recommended voltage range. The test passes if the voltage stays between 3.0V and 4.1V the entire time.
 
-4. The CubeSat shall maintain the battery temperature during discharge between -30C to 50C. [Level 1 Requirement 4]
+4. The CubeSat shall maintain the battery temperature during discharge between -30C to 50C. [Level 1 Requirement 1/4]
 
 > The battery temperature during operation will be continuously measured and compared to the recommended temperature range. The test passes if the temperature stays between -30C and 50C the entire time.
 
@@ -111,7 +111,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > Measure the output of all generated voltage rails to verify that each voltage is within ±5% tolerance range. Testing should ensure that these voltages remain stable under various load conditions during operation.
 
-7. The CubeSat shall enable or disable individual power consuming elements of the CubeSat within 1±0.5 second after the automated program in the microcontroller sends out commands and within 10±2 seconds after the ground station sends out commands.
+7. The CubeSat shall enable or disable individual power consuming elements of the CubeSat within 1±0.5 second after the automated program in the microcontroller sends out commands and within 10±2 seconds after the ground station sends out commands. [Level 1 Requirement 4]
 > Send out enable/disable commands from the microcontroller and observe whether the system can receive the command and shut down the power of the designated components/functions within 1±0.5 second;
 > Send out enable/disable commands from the ground station and observe whether the system can receive the command and shut down the power of the designated components/functions within 10±2 second.
 
