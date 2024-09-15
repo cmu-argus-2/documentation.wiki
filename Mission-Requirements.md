@@ -142,7 +142,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 > Test will be conducted through an outside vendor. After the test, the CubeSat will be inspected for structural integrity, with all components checked for loosening, damage, or displacement.
 
-2. The CubeSat shall be able to survive within a temperature range of -150°C to 125°C (GEVS, GSFC-STD-7000A). (Level 1 Requirement 3)
+2. The CubeSat shall survive within a temperature range of -150°C to 125°C (GEVS, GSFC-STD-7000A). (Level 1 Requirement 3)
 
 > Test will be conducted through a thermal vacuum chamber over multiple cycles. During the test, all critical systems will be monitored for performance, ensuring proper functionality without degradation. After the test, the CubeSat will be inspected for any physical damage due to thermal stress.
 
