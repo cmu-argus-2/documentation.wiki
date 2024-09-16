@@ -138,11 +138,11 @@ External surfaces that contact dispenser rails should be hard anodized.
 
 ### Hardware
 
-1. The CubeSat shall withstand random vibration levels of up to 14.1 grms for a duration of at least 120 seconds in each axis (GEVS, GSFC-STD-7000A). (Level 1 Requirement 3)
+1. The CubeSat shall withstand random vibration levels of up to 5.57 grms across a frequency range of 20 Hz to 2000 Hz in each axis, as defined in the SpaceX Rideshare Payload User's Guide (Table 4-6). (Level 1 Requirement 3)
 
 > Test will be conducted through an outside vendor. After the test, the CubeSat will be inspected for structural integrity, with all components checked for loosening, damage, or displacement.
 
-2. The CubeSat shall survive within a temperature range of -150°C to 125°C (GEVS, GSFC-STD-7000A). (Level 1 Requirement 3)
+2. The CubeSat shall survive within the bounding conductive boundary temperature range of -20°C to 69°C during the mission phases from liftoff to payload deployment, as defined in the SpaceX Rideshare Payload User's Guide (Table 4-11). (Level 1 Requirement 3)
 
 > Test will be conducted through a thermal vacuum chamber over multiple cycles. During the test, all critical systems will be monitored for performance, ensuring proper functionality without degradation. After the test, the CubeSat will be inspected for any physical damage due to thermal stress.
 
