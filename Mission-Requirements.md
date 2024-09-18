@@ -346,5 +346,8 @@
 5. The camera unit shall require at most XXX TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
 > These are stored in batches so that the Jetson can batch process these images.
 
+6. The GPU's power requirement shall not exceed 15W and the GPU has maximum memory of 8GB
+> Based on Jetson Nano
+
 
 </div></b><!--EndFragment-->
