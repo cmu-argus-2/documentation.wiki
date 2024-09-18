@@ -305,7 +305,7 @@
 > Verification/test: Simulate an Earth-like test environment, and assess the camera's focal length, sensor sensitivity, and field of view. Capture images and ensure they meet the desired quality and specifications, and compare image quality with existing Earth-image datasets at similar orbit conditions.
 
 8. At all times, there must be at least one camera pointing to the earth and one pointing to stars.
-> Verification/test: Distribute the cameras with enough FOV accordingly.
+> Verification/test: Distribute the cameras with enough FOV accordingly. Using 3D models or simulations, verify that at any given moment, one camera can see a portion of the Earth while another can see a portion of the stars. This includes modeling potential spacecraft rotations or movements and ensuring that the camera FOVs are wide enough to maintain coverage.
 
 ### Machine Learning Model for Feature Recognition
 
