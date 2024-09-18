@@ -15,47 +15,58 @@
 
 ### Structure
 
-1. The CubeSat shall follow all dimensional requirements pertaining to a 1U craft (A 1U craft shall fit within a 10 cm x 10 cm x 10 cm prism and shall weigh a maximum of 2 kg). [Level 1 Requirements 1, 2]
+1. The CubeSat shall follow all dimensional requirements pertaining to a 1U craft (A 1U craft shall fit within a 10 cm x 10 cm x 10 cm prism and shall weigh a maximum of 2 kg, subject to change based on the dispenser). [Level 1 Requirements 1, 2]
 
-> Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Verified using calipers
+> Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Verified using calipers.
 
 2. No components on the sides of the CubeSat shall protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser). [Level 1 Requirement 2]
 
-> Any protrusions will be dimensioned carefully in CAD and compliance will be verified on the final build using calipers (see CIFP)
+> Any protrusions will be dimensioned carefully in CAD and compliance will be verified on the final build using calipers (see CIFP).
 
 3. The CubeSat structure should be made from hard anodized aluminum alloy (70xx/60xx/50xx). [Level 1 Requirement 1, 2]
 
 > Anodized surfaces will be tested for contact at randomly selected points using a digital multimeter.
 
 4. The CubeSat rails shall have minimum width of 8.5mm. [Level 1 Requirement 2]
+
 > Rail dimensions will be measured in CAD and verified using calipers.
 
 5. The edges of the rails shall have a minimum radius of 1 mm. [Level 1 Requirement 2]
+
 > Rail dimensions will be measured in CAD and verified using calipers.
 
 6. The rails of the CubeSat shall have a minimum surface area of 6.5mm x 6.5mm contact with neighboring rails. [Level 1 Requirement 2]
+
 > Rail dimensions will be measured in CAD and verified using calipers.
 
-7. The CubeSat Rail shall have at least 75% contact with the dispenser rails and 25% of the rails may be recessed.
-> Measurement for this done in CAD
+7. The CubeSat Rail shall have at least 75% contact with the dispenser rails and 25% of the rails may be recessed as per CubeSat Design Spec Section 2.2.9. [Level 1 Requirement 1, 2]
 
-8. The center of gravity of the CubeSat shall fall within +/- 2 cm of the X and Y axes and +/- 3 cm of the Z axes, measured from the geometric center of each axis.
+> Measurement in CAD + verified via visual inspection of final CubeSat.
 
-9. The CubeSat shall pass random vibration testing.
+8. The center of gravity of the CubeSat shall fall within +/- 2 cm of the X and Y axes and +/- 2 cm of the Z axes, measured from the geometric center of each axis. (Table 2 CubeSat Design Spec) [Level 1 Requirement 1, 2]
 
-10. The CubeSat shall pass thermal bakeout testing. The CubeSat shall have a Total Mass Loss (TML) of less than or equal to 1.0%.The CubeSat materials shall have a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%. 
+> Mass properties to be measured in CAD to determine center of gravity.
 
-11. The CubeSat shall pass shock testing.
+9. The CubeSat shall pass random vibration testing. [Level 1 Requirement 2]
 
-12. The CubeSat shall have a separation mechanism to detach from other CubeSats sharing the dispenser space. (separation spring guidelines detailed in 2.2.14 of CubeSat requirements).
+> Payloads with 4-point interfaces shall be tested with SpaceX provided adapters to represent the Launch Vehicle stiffness and shall conform to Rideshare Payload Requirements or Notching of the primary mode of the payload can be done.
+
+
+10. The CubeSat shall pass shock testing. [Level 1 Requirement 2, 3]
+
+> Shock test levels and durations should conform with Rideshare requirements mentioned in Section 6.7.5.
+
+11. The CubeSat shall have a separation mechanism to detach from other CubeSats sharing the dispenser space. (separation spring guidelines detailed in 2.2.14 of CubeSat requirements). [Level 1 Requirement 1]
 > Separation springs should have max force <6.7 N and stroke length >2.5mm
 > Spring requirements based on manufacturer
 > Tests/specific requirements dependent on dispenser
 
-11. The CubeSat structure shall be compatible with the ExoLaunch EXOpod Nova development system (dispenser). 
-> Type: Rail
-> Max volume: 12U
-> Traits: Access ports, additional mass, extended protrusions, X-Y constraint, Z constraint, -Z Additional Volume (“Tuna Can”).
+12. The CubeSat structure shall be compatible with the ExoLaunch EXOpod Nova development system (dispenser). [Level 1 Requirement 2]
+> Conduct Mechanical compatibility test. Volume and mass will be measured in CAD.
+
+13. The CubeSat will have deployable solar panels and a deployable antenna, which should be deployed within 10 seconds (TBD) after release from the dispenser. In the case where these fail to deploy, other subsystems of the CubeSat shall still be able to operate without interruption. [Level 1 Requirement 4, 5, 6, 7]
+
+> Mechanical testing of deployment mechanism to ensure reliability, testing of the CubeSat in both the deployed and stowed configurations
 --
 
 </div></b><!--EndFragment-->
@@ -70,14 +81,25 @@
 
 ### Thermal
 
-1. The CubeSat shall survive in a high-vacuum environment with high temperatures in accordance with the CubeSat-to-dispenser.
+14. The CubeSat shall survive in a high-vacuum environment with high temperatures in accordance with the CubeSat-to-dispenser ICD requirements. The acceptable thermal range of CubeSat should be -40℃-75℃. The survival themal range of CubeSat should be -40℃-75℃. [Level 1 Requirement 3]
 
-> The CubeSat shall pass thermal bakeout testing. 
+> Thermal Bakeout Testing, TVAC cycling testing
 
+15. The CubeSat shall have a Total Mass Loss (TML) of less than or equal to 1.0%.The CubeSat materials shall have a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%. [Level 1 Requirement 2]
 
-2. CubeSat shall handle the vacuum and temperature range without being damaged.
+> The CubeSat shall pass thermal bakeout testing. Thermal vaccum and thermal cycle test levels  and durations should conform with Rideshare requirements mentioned in Section 6.7.10.
 
-> The CubeSat should pass the TVAC cycling testing. 
+16. The CubeSat shall be capable of withstanding vacuum levels of 10^-10 torr (TBD) and temperatures of -65 to +125 °C (TBD) without sustaining damage that prevents it from performing any functions.[Level 1 Requirement 3, 4]
+
+> Conduct TVAC testing based on SpaceX Rideshare Payload User's Guide
+
+17. The batteries of the CubeSat shall remain within the temperature range of -30 to +80 C (TBD) at all times during the mission. [Level 1 Requirement 3]
+
+> Thermal Simulation, Thermal Bakeout Testing
+
+18. All materials used on the CubeSat that are exposed to vacuum shall be found on the NASA Outgassing Materials list to have acceptable levels of outgassing. [Level 1 Requirement 1]
+
+> Outgas Testing, Cross Check Materials List
 
 --
 
