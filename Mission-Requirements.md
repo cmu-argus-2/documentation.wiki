@@ -17,26 +17,24 @@
 
 1. The CubeSat shall follow all dimensional requirements pertaining to a 1U craft (A 1U craft shall fit within a 10 cm x 10 cm x 10 cm prism and shall weigh a maximum of 2 kg, subject to change based on the dispenser). [Level 1 Requirements 1, 2]
 
-> Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Measure using calipers
+> Measurement in CAD + measurement after production. Mass properties measured in CAD + device measured on weighing scale (CubeSat official procedure). Verified using calipers
 
 2. No components on the sides of the CubeSat shall protrude further than 6.5 mm normal to the surface (subject to change based on the dispenser). [Level 1 Requirement 2]
 
 > Any protrusions will be dimensioned carefully in CAD and compliance will be verified on the final build using calipers (see CIFP)
 
-3. The CubeSat structure should be made from aluminum alloy. (Main structure and rails typically Aluminum 7075, 6061, 6082, 5005, 5052)
-External surfaces that contact dispenser rails should be hard anodized.
+3. The CubeSat structure should be made from hard anodized aluminum alloy (70xx/60xx/50xx). [Level 1 Requirement 1, 2]
 
-> Material certifications
-> Anodized surfaces are tested using digital multimeter
+> Anodized surfaces will be tested for contact at randomly selected points using a digital multimeter.
 
-4. The CubeSat rails shall have minimum width of 8.5mm.
-> Measured using calipers (see CIFP) Surface roughness <1.6 µm, 
-> Typically met through Type III hard anodization
+4. The CubeSat rails shall have minimum width of 8.5mm. [Level 1 Requirement 2]
+> Rail dimensions will be measured in CAD and verified using calipers.
 
-5. The edges of the rails shall have a minimum radius of 1 mm. 
-> Met through engineering drawings & manufacturer certifications
+5. The edges of the rails shall have a minimum radius of 1 mm. [Level 1 Requirement 2]
+> Rail dimensions will be measured in CAD and verified using calipers.
 
-6. The rails of the CubeSat shall have a minimum surface area of 6.5mm x 6.5mm contact with neighboring rails.
+6. The rails of the CubeSat shall have a minimum surface area of 6.5mm x 6.5mm contact with neighboring rails. [Level 1 Requirement 2]
+> Rail dimensions will be measured in CAD and verified using calipers.
 
 7. The CubeSat Rail shall have at least 75% contact with the dispenser rails and 25% of the rails may be recessed.
 > Measurement for this done in CAD
