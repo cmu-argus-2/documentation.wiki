@@ -343,7 +343,7 @@
 4. The system shall control input image rate into the ML model inference, e.g.: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
 > Possible verification/test: test with different range of input rate and measure the model performance to find the best rate. The challenge is to have input images that emulate that scenario.
 
-5. The camera unit shall require at most TODO TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
+5. The camera unit shall require at most XXX TB of memory on the camera capture board, corresponding to at most 1 high-FOV-low-res and 10 low-FOV-high-res images.
 > These are stored in batches so that the Jetson can batch process these images.
 
 
