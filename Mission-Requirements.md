@@ -187,7 +187,7 @@ External surfaces that contact dispenser rails should be hard anodized.
 2.?.1.2.2. The communications subsystem shall include a redundancy mechanism to ensure basic communication in case of primary system failure.
 >Test/verification: Simulate a primary communication system failure by disabling the main communication system during a ground station contact. Test by attempting to establish communication with the CubeSat and transmit basic telemetry and emergency commands.
 
-2.?.1.2.3. The ground station shall be capable of receiving signals from Argus-2 with a minimum gain of 5dBi (?)
+2.?.1.2.3. The ground station shall be capable of receiving signals from Argus-2 with a minimum gain of 10dBi (?)
 >Test/verification: Conduct a ground station reception test using a signal generator to emulate the CubeSat transmission. Set the signal power and distance to simulate the actual communication link budget, considering the satellite's altitude and operational distance.
 
 2.?.1.2.4. The communications subsystem shall achieve a minimum link margin of 10 dB between Argus-2 and the ground station, accounting for free-space path loss, atmospheric losses, antenna gain, and power availability. 
@@ -197,10 +197,13 @@ External surfaces that contact dispenser rails should be hard anodized.
 >Test/verification: Attempt to transmit/receive data at a rate of 1 kb/s and 10 kb/s for the duration of one ground pass. 
 
 2.?.1.2.6. Ground station can receive at least 10 images in VGA resolution from the satellite. 
->Test/verification: test on the ground that the ground station can receive at least 10 images in VGA resolution 
+>Test/verification: test on the ground that the ground station can receive at least 10 images in VGA resolution. 
 
 2.?.1.2.7. The communications system shall implement a coding scheme (protocol) to ensure data integrity during transmission.
 >Test/verification: Perform an end-to-end data transmission test by sending known data packets (e.g., test patterns or telemetry data) from the spacecraft’s communication system to the ground station. Introduce artificial noise or signal degradation to simulate realistic space conditions (e.g., low SNR).
+
+2.?.1.2.8. The communications subsystem shall ensure that the Energy per Bit to Noise Power Spectral Density Ratio (Eb/N0) is maintained at a minimum of 10 dB for reliable data transmission.
+>Test/verification: Perform ground station link testing and measure the Eb/N0 to ensure it meets the specified minimum under nominal operating conditions.
 
 ### 2.?.2 Operations
 ***
