@@ -11,3 +11,5 @@
 [NOAA Camera Licensing](https://www.space.commerce.gov/regulations/commercial-remote-sensing-regulatory-affairs/licensing/)
 
 [Falcon User Guide](https://www.spacex.com/media/falcon-users-guide-2021-09.pdf)
+
+[SpaceX Rideshare Payload User's Guide](https://storage.googleapis.com/rideshare-static/Rideshare_Payload_Users_Guide.pdf)
