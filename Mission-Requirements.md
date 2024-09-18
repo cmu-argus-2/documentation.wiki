@@ -328,7 +328,7 @@
 > Verification/test: Testable and simulated during training and testing. Depends on the method for extracting terrestrial features.
 
 7. The model shall perform pre-processing on the images. This pre-processing will include the detection of blur and glare, blur recovery, for example, and will correct or throw out images that are unusable.
-> Verification/test: Laplacian Variance: A common method to detect blur is by computing the variance of the Laplacian of the image. Low variance indicates a blurred image.
+> Verification/test: Laplacian Variance: A common method to detect blur is by computing the variance of the Laplacian of the image. Low variance indicates a blurred image. If we execute blur recovery, calculating the similarity between two images to evaluate the amount of blur pixels recovered. 
 
 ### Downlink, Power, & Storage
 1. The system shall be able to identify and downlink earth-facing images (of _various_ locations on Earth) to feed to the landmark inference model (i.e., images in which the Earth occupies at least 75% of the image).
